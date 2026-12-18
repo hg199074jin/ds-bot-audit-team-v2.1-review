@@ -1,0 +1,102 @@
+{
+ "checkedAt": "2026-12-18",
+ "issues": [],
+ "revision": 436,
+ "stateSha256": "3349c4b5af89eb77f8bd936b50c52a13e7358b0c2afe6353d1d59616175035af",
+ "texts": {
+  "allOk": true,
+  "noticeEqualsBaseline": true
+ },
+ "teamMemory": {
+  "entries": 9,
+  "sha256": "e679a2603bc36291b68ec6c39810ad1ffed2cda11060226283121404b596417c",
+  "newMoneyRulePresent": true,
+  "newLawRulePresent": true,
+  "noFakeCaseNumbersInNew": true
+ },
+ "capabilities": {
+  "count": 47,
+  "othersChanged": [],
+  "modesOk": true,
+  "always": 41,
+  "catalog": 76
+ },
+ "auditArena": {
+  "contentMatchesApproved": true,
+  "descMatchesApproved": true,
+  "contentChars": 7909,
+  "contentSha256": "efd6d8c2d44a5e59845752ad70787d7865549d22dcebf1885ffdbf09c7e9e902",
+  "description": "审计赛马（V2.2）：按任务选择最小必要策略，日常重大问题优先两候选；冻结任务与资料，先建基线后独立分析、结果冻结后才比",
+  "attachedTo": [
+   "A01"
+  ]
+ },
+ "team": {
+  "files": 705,
+  "nonSkillMd": 658,
+  "dirs": 47,
+  "changedVsV21": [
+   "audit-arena/SKILL.md"
+  ],
+  "matchesV22Manifest": true
+ },
+ "allSkills": {
+  "files": 779,
+  "nonSkillMd": 729,
+  "unchanged": true,
+  "auditArenaOriginalIntact": true
+ },
+ "extraDirsOk": true,
+ "room": {
+  "name": "审计执行团队（Mira V2.1）",
+  "members": 8,
+  "extraDirs": [
+   "E:\\DSH_Work\\mira-audit\\skills\\team"
+  ],
+  "goalStatus": "complete"
+ },
+ "a07ConfigSha256": "f45e074d4ae6fdd0ab6eb2d1fb6f736fafa4acd074c74c51dce0eef7cc4cdeda",
+ "agentTeamsInBundles": false,
+ "ports": {
+  "7900": true,
+  "17830": true,
+  "1873": true,
+  "1872": false,
+  "3425": true,
+  "1933": true,
+  "18787": true
+ },
+ "learning": {
+  "proposals": 0,
+  "learned": {},
+  "prefs": {}
+ },
+ "backups": {
+  "v22-pre": {
+   "files": 3904,
+   "bytes": 72442306,
+   "stateSha": "ed9730fb5245eecf4aaad0a09c26930f51e632141b93cfce970f5d819fa46bf8"
+  },
+  "v21-final": {
+   "files": 3903,
+   "bytes": 72347104,
+   "stateSha": "ed9730fb5245eecf4aaad0a09c26930f51e632141b93cfce970f5d819fa46bf8"
+  },
+  "v21-pre": {
+   "files": 3195,
+   "bytes": 61497555,
+   "stateSha": "fd348a2b43bf4d6e609161df6aa1129baac90411fa97c4d1f57caff339aaf4c4"
+  }
+ },
+ "credentialFilesInBackups": [],
+ "openvikingWorkspaceConfig": {
+  "version": 1,
+  "bypass": {
+   "session_patterns": [
+    "C:/Users/jin_z/.dsh/bot/workspace"
+   ]
+  }
+ },
+ "a04CorrectedSha256": "0fbf7b2036c674fa98241d31c8c52eef0b21d22c1d92231c94cb5c919bbf6776",
+ "allOk": true
+}

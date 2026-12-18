@@ -1,0 +1,125 @@
+{
+ "appliedAt": "2026-12-18 12:08:39",
+ "revisionBefore": 427,
+ "bots": [
+  {
+   "name": "A01",
+   "status": 200,
+   "respName": "A01"
+  },
+  {
+   "name": "A02",
+   "status": 200,
+   "respName": "A02"
+  },
+  {
+   "name": "A03",
+   "status": 200,
+   "respName": "A03"
+  },
+  {
+   "name": "A04",
+   "status": 200,
+   "respName": "A04"
+  },
+  {
+   "name": "A05",
+   "status": 200,
+   "respName": "A05"
+  },
+  {
+   "name": "A06",
+   "status": 200,
+   "respName": "A06"
+  },
+  {
+   "name": "A08",
+   "status": 200,
+   "respName": "A08"
+  },
+  {
+   "name": "A09",
+   "status": 200,
+   "respName": "A09"
+  }
+ ],
+ "memories": [
+  {
+   "text": "涉及保证金、比例上限等金额事项，必须区分采购文件要求提交金额、法定上限金额、理论超限金额、实际提交或收取金额、经证据证实的实际超收金额；数学计算正确不等于审计结论正确，缺少实际缴纳或收取证据时不得认定已经超收。",
+   "status": 201,
+   "entry": {
+    "id": "mem_750c079f1a8723b3",
+    "scope": "team",
+    "topic": null,
+    "text": "涉及保证金、比例上限等金额事项，必须区分采购文件要求提交金额、法定上限金额、理论超限金额、实际提交或收取金额、经证据证实的实际超收金额；数学计算正确不等于审计结论正确，缺少实际缴纳或收取证据时不得认定已经超收。",
+    "pinned": false,
+    "added": "2026-12-18"
+   }
+  },
+  {
+   "text": "法规研究必须区分官方原文核验、修订及现行效力核验、审计事项发生期间适用性、具体主体及业务适用性；网络访问成功或抓到单页原文不等于法规适用性核验完成。",
+   "status": 201,
+   "entry": {
+    "id": "mem_d4a9bcd774e8e938",
+    "scope": "team",
+    "topic": null,
+    "text": "法规研究必须区分官方原文核验、修订及现行效力核验、审计事项发生期间适用性、具体主体及业务适用性；网络访问成功或抓到单页原文不等于法规适用性核验完成。",
+    "pinned": false,
+    "added": "2026-12-18"
+   }
+  }
+ ],
+ "verify": {
+  "revisionAfter": 435,
+  "bots": {
+   "A01": {
+    "equalsExpected": true,
+    "chars": 2969,
+    "sha256": "3beecdd0033c76d8204e0f521823cfa390ad301a14401d6b9f84d703cf7ba7e8"
+   },
+   "A02": {
+    "equalsExpected": true,
+    "chars": 1189,
+    "sha256": "705b4778090ac51e454a887450533f9afd5e78733a3b2d1591b514df59c1ac40"
+   },
+   "A03": {
+    "equalsExpected": true,
+    "chars": 1173,
+    "sha256": "17932eea58511703b308cd7c5a29192342c62fa10a3d7d7694a90eb83d6aec1d"
+   },
+   "A04": {
+    "equalsExpected": true,
+    "chars": 1526,
+    "sha256": "5e30270c740e65387edc0b580f9ffa802216d4a7dfe9eabf8bf96b63a223c293"
+   },
+   "A05": {
+    "equalsExpected": true,
+    "chars": 1153,
+    "sha256": "0f4812c6a461b779be77f6f0e8ca1a9c1611f2e77db272e5c44c3fec227ba397"
+   },
+   "A06": {
+    "equalsExpected": true,
+    "chars": 1373,
+    "sha256": "816ac362add20b5fd4ba6ed716fc5baebb5504d0fafa3c57e488a198318190ff"
+   },
+   "A08": {
+    "equalsExpected": true,
+    "chars": 1298,
+    "sha256": "8ec314d6074e6ec92f1781feb56b3f36ea73c43c159728c73e75f8e77d5f2179"
+   },
+   "A09": {
+    "equalsExpected": true,
+    "chars": 1252,
+    "sha256": "d568efca6afb3863decd29d3ff4a3f349ec2dab4cc75594a9ac911ad97fd8719"
+   }
+  },
+  "allOk": true,
+  "teamMemoryPresent": {
+   "m0": true,
+   "m1": true
+  },
+  "teamMemoryEntries": 9,
+  "noticeUnchanged": true,
+  "capabilitiesUnchanged": true
+ }
+}

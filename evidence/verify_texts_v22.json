@@ -1,0 +1,63 @@
+{
+ "revision": 436,
+ "bots": {
+  "A01": {
+   "equalsExpected": true,
+   "previousPreserved": true,
+   "originalMiraPrefixPreserved": true,
+   "chars": 2969,
+   "sha256": "3beecdd0033c76d8204e0f521823cfa390ad301a14401d6b9f84d703cf7ba7e8"
+  },
+  "A02": {
+   "equalsExpected": true,
+   "previousPreserved": true,
+   "originalMiraPrefixPreserved": true,
+   "chars": 1189,
+   "sha256": "705b4778090ac51e454a887450533f9afd5e78733a3b2d1591b514df59c1ac40"
+  },
+  "A03": {
+   "equalsExpected": true,
+   "previousPreserved": true,
+   "originalMiraPrefixPreserved": true,
+   "chars": 1173,
+   "sha256": "17932eea58511703b308cd7c5a29192342c62fa10a3d7d7694a90eb83d6aec1d"
+  },
+  "A04": {
+   "equalsExpected": true,
+   "previousPreserved": true,
+   "originalMiraPrefixPreserved": true,
+   "chars": 1526,
+   "sha256": "5e30270c740e65387edc0b580f9ffa802216d4a7dfe9eabf8bf96b63a223c293"
+  },
+  "A05": {
+   "equalsExpected": true,
+   "previousPreserved": true,
+   "originalMiraPrefixPreserved": true,
+   "chars": 1153,
+   "sha256": "0f4812c6a461b779be77f6f0e8ca1a9c1611f2e77db272e5c44c3fec227ba397"
+  },
+  "A06": {
+   "equalsExpected": true,
+   "previousPreserved": true,
+   "originalMiraPrefixPreserved": true,
+   "chars": 1373,
+   "sha256": "816ac362add20b5fd4ba6ed716fc5baebb5504d0fafa3c57e488a198318190ff"
+  },
+  "A08": {
+   "equalsExpected": true,
+   "previousPreserved": true,
+   "originalMiraPrefixPreserved": true,
+   "chars": 1298,
+   "sha256": "8ec314d6074e6ec92f1781feb56b3f36ea73c43c159728c73e75f8e77d5f2179"
+  },
+  "A09": {
+   "equalsExpected": true,
+   "previousPreserved": true,
+   "originalMiraPrefixPreserved": true,
+   "chars": 1252,
+   "sha256": "d568efca6afb3863decd29d3ff4a3f349ec2dab4cc75594a9ac911ad97fd8719"
+  }
+ },
+ "allOk": true,
+ "noticeEqualsBaseline": true
+}

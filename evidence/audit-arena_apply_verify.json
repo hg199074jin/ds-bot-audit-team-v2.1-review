@@ -1,0 +1,23 @@
+{
+ "nativeContentMatchesExpectedRstrip": true,
+ "nativeDescriptionMatchesExpected": true,
+ "nativeContentChars": 7909,
+ "nativeContentSha256": "efd6d8c2d44a5e59845752ad70787d7865549d22dcebf1885ffdbf09c7e9e902",
+ "localSkillBodyMatchesNative": true,
+ "localSkillSha256": "9b365416f10ce43fe30975d4a5db4c68f5b73994a82fb3306497fa5899226419",
+ "oldLocalSkillSha256": "b0ae082bf0fda830b5437ebf687b56c55c07fee6c5c306dfd7a944aa167f5a86",
+ "localFrontmatterDescriptionMatches": true,
+ "auditArenaAttachedTo": [
+  "A01"
+ ],
+ "attachmentsChanged": [],
+ "changed": [
+  "audit-arena/SKILL.md"
+ ],
+ "removed": [],
+ "added": [],
+ "teamFiles": 705,
+ "teamNonSkillMd": 658,
+ "teamSkillDirs": 47,
+ "allOk": true
+}

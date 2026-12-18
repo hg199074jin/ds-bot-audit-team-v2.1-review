@@ -1,12 +1,14 @@
 # audit-arena Skill 最小增量改进建议（V2.2，待用户批准）
 
+**执行状态（2026-12-18 V2.2 审核整改）：用户已明确批准，已由 A01 通过 DS-Bot 原生 `save_capability` 应用为 audit-arena V2.2。** 新正文 7,909 字符、SHA-256 `efd6d8c2…e902`；新描述 V2.2；本地运行目录 `skills/team/audit-arena/SKILL.md` 已同步（SHA-256 `9b365416…26419`）；`skills/all` 与 `skills/roles` 原 V2.1 基线未改，其他附件/挂载未变。下文为原建议原文（保留作历史）；应用证据见 `v22/audit-arena_v2.2_manifest.json`、`v22/audit-arena_apply_verify.json`、`v22/ERRATA.md`。
+
 日期：2026-12-18　状态：**仅建议，未修改现有技能正文，未创建重复技能**
 
 ## 一、依据与对比范围
 
 - 任务书第十节（Universal Agent Arena 专业赛马与策略选择机制 V2.0）。
 - 参考仓库：`https://github.com/hg199074jin/universal-agent-arena`，本轮浅克隆 HEAD `ddd9177540ac3052880e0fbc95c3465dbbee5fd4`（2026-12-06，v3.0.0 相关）。仅阅读 README.md、docs/usage.md、skills/universal-agent-arena/SKILL.md 及其 references、三个上文列出的方法文档，以及四个 Task Pack 1.0.0 的 pack.yaml、task-template.md、worker-instructions.md、acceptance/checklist.md、output-templates、fixtures；未安装运行器，未做全面源码审计。
-- 被比较技能：`E:\DSH_Work\mira-audit\skills\team\audit-arena\SKILL.md`（11,096 字节；SHA-256 `b0ae082bf0fda830b5437ebf687b56c55c07fee6c5c306dfd7a944aa167f5a86`），附 3 个参考/脚本文件不变。该技能当前已配置为 **Catalog 按需加载**（A01 已挂载，按任务调用 use_pack）。
+- 被比较技能：`<工作目录>\mira-audit\skills\team\audit-arena\SKILL.md`（11,096 字节；SHA-256 `b0ae082bf0fda830b5437ebf687b56c55c07fee6c5c306dfd7a944aa167f5a86`），附 3 个参考/脚本文件不变。该技能当前已配置为 **Catalog 按需加载**（A01 已挂载，按任务调用 use_pack）。
 - 参考仓库限制：README 明示 **V3.0.0 Windows 真机未认证**（仅 V1 时期 Document 路径有 Windows 验收）；本阶段不安装完整运行器，不新增 CLI Adapter、数据库、Web 工作台或独立调度系统，不据此宣称 Windows 兼容。
 
 ## 二、重合度判断

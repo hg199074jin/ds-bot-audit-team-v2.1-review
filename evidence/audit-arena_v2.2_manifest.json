@@ -1,0 +1,9 @@
+{
+ "oldContentSha256": "6bf41644b2ef32f40871dca3820305424b96367da5348446c0357659f24eac9b",
+ "newContentSha256": "893aa1ef8185f68dc2b4ab665b57fae5b26c4f522c4abb016b3c780e831d3d8e",
+ "oldChars": 5325,
+ "newChars": 7910,
+ "newDescription": "审计赛马（V2.2）：按任务选择最小必要策略，日常重大问题优先两候选；冻结任务与资料，先建基线后独立分析、结果冻结后才比较；至少两个有效候选才比较，仅一个只核验证据不排名；同一模型路由只称专业视角或方法赛马，不称异构；证据优先、保留少数意见与未决事项；A07 仅接受用户直接委派、不自动派发。触发词：赛马、独立分析、多视角比较、风险识别赛马、M3、M4、Arena、多Agent对比。",
+ "newSkillMdSha256": "9b365416f10ce43fe30975d4a5db4c68f5b73994a82fb3306497fa5899226419",
+ "leftoverSuspiciousTerms": []
+}

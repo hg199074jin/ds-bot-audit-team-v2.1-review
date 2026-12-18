@@ -29,13 +29,13 @@ A07 独立质量复核不是 DS-Bot 团队成员，未被调用。
 ## 三、Skills、能力池与 scripts/references
 
 1. **能力池**：DS-Bot 共享池现有 47 个自定义技能（`state.json` 逐项计数）＋ 7 个 built-in，共 54 个。`audit-quality-review`、`audit-workpaper-review`、`tianchuan-audit-perspective` 已删除，DS-Bot 池内不再存在；A07 未挂载任何能力。
-2. **挂载归属**：以 `E:\DSH_Work\mira-audit\skills\roles\a01…a09` 目录为准，与 8 个 Bot 实际 `capabilities` 集合逐项比对，差异为 0。唯一改名：`financial-due-diligence-checklist` → `financial-dd-checklist`（内容未改）。
-3. **scripts/references 处理**：`save_capability` 只保存了 SKILL.md 正文；原技能目录下共 729 个非 SKILL.md 文件（分布在 35 个技能目录，含 A07 专用技能及随附资源）未复制进能力池，仍完整保留在本地原目录。已通过 DS-Bot 原生 `update_group` 将群聊 `extra_dirs` 设为 `E:\DSH_Work\mira-audit\skills\all`，群内全体成员均可按“技能名子目录/相对路径”直接读取这些脚本与参考资料，无需改源码或另建迁移工具。验收中 A06 只读访问 `audit-core\scripts\audit_checks.py`，报告大小 5,124 字节；A01 复核一致；主控独立核对本地大小与 SHA256（`7F4AC593D932980F1235224041E18F81B886B35367E10F18C9B1614A84B09FE1`）一致，未执行该脚本。
+2. **挂载归属**：以 `<工作目录>\mira-audit\skills\roles\a01…a09` 目录为准，与 8 个 Bot 实际 `capabilities` 集合逐项比对，差异为 0。唯一改名：`financial-due-diligence-checklist` → `financial-dd-checklist`（内容未改）。
+3. **scripts/references 处理**：`save_capability` 只保存了 SKILL.md 正文；原技能目录下共 729 个非 SKILL.md 文件（分布在 35 个技能目录，含 A07 专用技能及随附资源）未复制进能力池，仍完整保留在本地原目录。已通过 DS-Bot 原生 `update_group` 将群聊 `extra_dirs` 设为 `<工作目录>\mira-audit\skills\all`，群内全体成员均可按“技能名子目录/相对路径”直接读取这些脚本与参考资料，无需改源码或另建迁移工具。验收中 A06 只读访问 `audit-core\scripts\audit_checks.py`，报告大小 5,124 字节；A01 复核一致；主控独立核对本地大小与 SHA256（`7F4AC593D932980F1235224041E18F81B886B35367E10F18C9B1614A84B09FE1`）一致，未执行该脚本。
 4. **群公告**：已按任务原文写入（159 字），明确 A01 统筹、简单任务优先单个 Bot、A07 不在群不参与调度、未经用户确认不得把 AI 判断作为权威知识保存、客户资料及专属事实不得进入跨项目共享记忆。
 
 ## 四、团队记忆
 
-`C:\Users\jin_z\.dsh\bot\memory\team\MEMORY.md` 已由 A01 写入并回读 7 条（均为 `scope=team, always=true`，逐条独立）：
+`C:\Users\<user>\.dsh\bot\memory\team\MEMORY.md` 已由 A01 写入并回读 7 条（均为 `scope=team, always=true`，逐条独立）：
 
 1. 用户明确确认的工作偏好及专业经验，应自动沉淀到长期记忆。
 2. 收到用户反馈后，应提出岗位 Skills 改进建议。
@@ -61,13 +61,13 @@ A07 独立质量复核不是 DS-Bot 团队成员，未被调用。
 ## 六、切换、保留与回滚
 
 - **旧 Agent Teams**：用原生 `plugin_manager set_bundle` 将 `@nanmicoder/dsh-agent-teams` 设为 disabled，返回 `changed:true, warnings:[]`；桌面 `package.json` 的启用 bundles 列表已不含该包（依赖仍在 `node_modules`/dependencies 中，未手改源码）。工具标记 `application:restart-required`（unmanaged-plugin），即下次重启桌面 DSH 完成进程级卸载；为避免中断当前会话与 DS-Bot 服务，本次未强制重启。
-- **旧 1872 A 队服务**：最终检查 1872 无监听进程（此前已停止或随宿主退出），未再执行额外停止操作；旧 profile `C:\Users\jin_z\.dsh\profiles\mira-audit` 原样保留，作为回滚与证据。
-- **A07 独立 Host**：`E:\DSH_Work\mira-audit\a07-home`（独立 DSH_HOME、profile `mira-audit-a07`、独立配置与会话）原样保留，未改动、未调用、未共享记忆。最终检查 1873 无监听、无 A07 进程在运行；当前会话环境未提供其启动所需的 `MAGPIE_GATEWAY_KEY`，故未代为重启。需要恢复时请从具备该环境变量的终端按原实施报告命令启动 `mira-audit-a07 --no-open --port 1873`。
-- **备份**：`E:\DSH_Work\ds-bot-selection\backup\20261218-0022\` 保存了 DS-Bot `state.json`、`memory/`（含团队记忆）、停用后的 desktop `package.json` 与 `cordis.patch.yml`；另保留 `state.json` 变更前桌面配置的 `.bak` 文件。备份不含 API 令牌或凭据文件。
+- **旧 1872 A 队服务**：最终检查 1872 无监听进程（此前已停止或随宿主退出），未再执行额外停止操作；旧 profile `C:\Users\<user>\.dsh\profiles\mira-audit` 原样保留，作为回滚与证据。
+- **A07 独立 Host**：`<工作目录>\mira-audit\a07-home`（独立 DSH_HOME、profile `mira-audit-a07`、独立配置与会话）原样保留，未改动、未调用、未共享记忆。最终检查 1873 无监听、无 A07 进程在运行；当前会话环境未提供其启动所需的 `MAGPIE_GATEWAY_KEY`，故未代为重启。需要恢复时请从具备该环境变量的终端按原实施报告命令启动 `mira-audit-a07 --no-open --port 1873`。
+- **备份**：`<工作目录>\ds-bot-selection\backup\20261218-0022\` 保存了 DS-Bot `state.json`、`memory/`（含团队记忆）、停用后的 desktop `package.json` 与 `cordis.patch.yml`；另保留 `state.json` 变更前桌面配置的 `.bak` 文件。备份不含 API 令牌或凭据文件。
 
 ## 七、已知限制与真实项目上线前剩余事项
 
-1. **脚本/附件依赖本地目录**：729 个非 SKILL.md 文件未进入 DS-Bot 能力池，读取依赖群聊 `extra_dirs` 指向的 `E:\DSH_Work\mira-audit\skills\all`；若移动或清理该目录，需同步更新群聊 extra_dirs。部分脚本还依赖 Python/openpyxl 等本地运行环境，本次仅验证只读访问，未逐一实跑。
+1. **脚本/附件依赖本地目录**：729 个非 SKILL.md 文件未进入 DS-Bot 能力池，读取依赖群聊 `extra_dirs` 指向的 `<工作目录>\mira-audit\skills\all`；若移动或清理该目录，需同步更新群聊 extra_dirs。部分脚本还依赖 Python/openpyxl 等本地运行环境，本次仅验证只读访问，未逐一实跑。
 2. **群聊自动收尾可靠性**：首个群聊轮次 A01 未自动汇总、催办后正常；真实多成员长任务是否稳定自动收尾尚未验证，上线初期建议对群聊结果做人工确认。
 3. **A07 当前未运行**：独立配置完整保留，但 1873 未监听；正式使用 A07 前需由具备网关密钥的环境启动并单独验证，不属于本次 DS-Bot 执行团队验收范围。
 4. **Agent Teams 卸载待重启**：配置已停用，下次重启桌面 DSH 后才完全退出进程。
