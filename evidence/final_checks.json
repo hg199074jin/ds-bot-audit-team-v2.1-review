@@ -1,0 +1,165 @@
+{
+ "issues": [],
+ "notice": {
+  "chars": 934,
+  "sha256": "98366baaa1f18c5ebe937a2f8942210d044ee7220f4fbb075e34e9494d5b5325",
+  "originalPreserved": true,
+  "rule14": true
+ },
+ "instructions": {
+  "A01": {
+   "chars": 2613,
+   "sha256": "b013c379ef03a3872e55c3782a34661ffa4dc321c66f6888735a38968252c7d7",
+   "exact": true
+  },
+  "A02": {
+   "chars": 1042,
+   "sha256": "cefd9733e3d78ea8786a678de1c4fb8f310dd949f71defc83c5f8243204e3d49",
+   "exact": true
+  },
+  "A03": {
+   "chars": 1026,
+   "sha256": "f1805a2644b549632aad576aa9c98e8cd2db03b239a5154fb568ca6dbe2854af",
+   "exact": true
+  },
+  "A04": {
+   "chars": 1023,
+   "sha256": "dd4ee3b0e3b7af05fb7790928663de71380278aef39b77a62c33d0c36b7f5ed1",
+   "exact": true
+  },
+  "A05": {
+   "chars": 1006,
+   "sha256": "ec810bf53350f86d9256e4bdcf1f5ebc4ed9b514f04cbfe0816e7374bbe448aa",
+   "exact": true
+  },
+  "A06": {
+   "chars": 1049,
+   "sha256": "26055083b87a71e609d1baeabf5451922531dbf9e198ba4aa9bd85d5efe0b1ea",
+   "exact": true
+  },
+  "A08": {
+   "chars": 1151,
+   "sha256": "4f758d58cc764c836855fc383a7afe3bb200461260f305e3cacfc564f2da73b8",
+   "exact": true
+  },
+  "A09": {
+   "chars": 1105,
+   "sha256": "a1e8c2134fe34a3c6b4dcbfd8f0863e17623419d0a4c56d701386dabfa331a44",
+   "exact": true
+  }
+ },
+ "capabilities": {
+  "always": 41,
+  "catalog": 76,
+  "total": 117,
+  "definitionsUnchanged": true,
+  "modesOk": true
+ },
+ "allSkills": {
+  "files": 779,
+  "nonSkillMd": 729,
+  "unchanged": true
+ },
+ "teamSkills": {
+  "dirs": 47,
+  "files": 705,
+  "nonSkillMd": 658,
+  "matchesManifest": true,
+  "a07OnlyAbsent": true
+ },
+ "extraDirs": {
+  "botsAllTeam": true,
+  "room": [
+   "E:\\DSH_Work\\mira-audit\\skills\\team"
+  ]
+ },
+ "models": {
+  "A01": [
+   "magpie/group/deepseek-pool",
+   "high"
+  ],
+  "A02": [
+   "magpie/group/deepseek-pool",
+   "high"
+  ],
+  "A03": [
+   "magpie/group/deepseek-pool",
+   "high"
+  ],
+  "A04": [
+   "magpie/group/deepseek-pool",
+   "high"
+  ],
+  "A05": [
+   "magpie/group/deepseek-pool",
+   "high"
+  ],
+  "A06": [
+   "magpie/group/deepseek-pool",
+   "high"
+  ],
+  "A08": [
+   "magpie/group/deepseek-pool",
+   "high"
+  ],
+  "A09": [
+   "magpie/group/deepseek-pool",
+   "high"
+  ]
+ },
+ "mainBotIds": [
+  "session-97788b1e-9051-47e2-a5ce-26f96a38d84b"
+ ],
+ "room": {
+  "name": "审计执行团队（Mira V2.1）",
+  "members": 8,
+  "admin": "A01",
+  "hasA07": false
+ },
+ "teamMemory": {
+  "lines": 7,
+  "sha256": "78d8eafbbfb2d45f6e75b8cb80a46c1fc5d2fbdbdd046bf015609baeebe4dfa8",
+  "unchangedFromPre": true
+ },
+ "learning": {
+  "prefs": {},
+  "proposals": 0,
+  "settled": 0,
+  "learned": {},
+  "pendingBots": [
+   "session-97788b1e-9051-47e2-a5ce-26f96a38d84b"
+  ],
+  "lastRun": 1797522290771,
+  "stateSha": "373d41dd2afbfad556f34b9911cbc9ee2adb14159737099d65013698776609b8"
+ },
+ "agentTeams": {
+  "inBundles": false,
+  "dependencyPresent": true
+ },
+ "ports": {
+  "7900": true,
+  "17830": true,
+  "1873": true,
+  "1872": false,
+  "3425": true,
+  "1933": true,
+  "18787": true
+ },
+ "backups": {
+  "pre": {
+   "dir": "E:\\DSH_Work\\ds-bot-selection\\backup\\v21-pre-20261218-1105",
+   "files": 3195,
+   "bytes": 61497555,
+   "stateSha": "fd348a2b43bf4d6e609161df6aa1129baac90411fa97c4d1f57caff339aaf4c4"
+  },
+  "final": {
+   "dir": "E:\\DSH_Work\\ds-bot-selection\\backup\\v21-final-20261218-1105",
+   "files": 3903,
+   "bytes": 72347104,
+   "stateSha": "ed9730fb5245eecf4aaad0a09c26930f51e632141b93cfce970f5d819fa46bf8"
+  }
+ },
+ "a07ConfigSha": "f45e074d4ae6fdd0ab6eb2d1fb6f736fafa4acd074c74c51dce0eef7cc4cdeda",
+ "backupsContainCredentialFiles": [],
+ "allOk": true
+}

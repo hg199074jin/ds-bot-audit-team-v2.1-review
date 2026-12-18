@@ -1,0 +1,67 @@
+{
+ "A01": {
+  "equalsExpected": true,
+  "originalPrefixIntact": true,
+  "originalChars": 815,
+  "newChars": 2613,
+  "suffixCount": 1
+ },
+ "A02": {
+  "equalsExpected": true,
+  "originalPrefixIntact": true,
+  "originalChars": 569,
+  "newChars": 1042,
+  "suffixCount": 1
+ },
+ "A03": {
+  "equalsExpected": true,
+  "originalPrefixIntact": true,
+  "originalChars": 553,
+  "newChars": 1026,
+  "suffixCount": 1
+ },
+ "A04": {
+  "equalsExpected": true,
+  "originalPrefixIntact": true,
+  "originalChars": 550,
+  "newChars": 1023,
+  "suffixCount": 1
+ },
+ "A05": {
+  "equalsExpected": true,
+  "originalPrefixIntact": true,
+  "originalChars": 533,
+  "newChars": 1006,
+  "suffixCount": 1
+ },
+ "A06": {
+  "equalsExpected": true,
+  "originalPrefixIntact": true,
+  "originalChars": 576,
+  "newChars": 1049,
+  "suffixCount": 1
+ },
+ "A08": {
+  "equalsExpected": true,
+  "originalPrefixIntact": true,
+  "originalChars": 678,
+  "newChars": 1151,
+  "suffixCount": 1
+ },
+ "A09": {
+  "equalsExpected": true,
+  "originalPrefixIntact": true,
+  "originalChars": 632,
+  "newChars": 1105,
+  "suffixCount": 1
+ },
+ "notice": {
+  "equalsExpected": true,
+  "originalPreserved": true,
+  "chars": 934,
+  "rule14Present": true,
+  "count14": 1
+ },
+ "allOk": true,
+ "revision": 307
+}

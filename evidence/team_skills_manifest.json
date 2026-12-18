@@ -1,0 +1,3584 @@
+{
+ "source": "E:\\DSH_Work\\mira-audit\\skills\\all",
+ "teamDir": "E:\\DSH_Work\\mira-audit\\skills\\team",
+ "skillDirs": 47,
+ "dirNames": [
+  "accounting-entry-test",
+  "asset-valuation-reviewer",
+  "audit-annual-consolidation-notes",
+  "audit-arena",
+  "audit-compliance",
+  "audit-core",
+  "audit-cycle-inventory-cost",
+  "audit-cycle-invest-finance",
+  "audit-cycle-payroll-expense",
+  "audit-cycle-procurement",
+  "audit-cycle-sales",
+  "audit-data-analysis",
+  "audit-data-verify",
+  "audit-economic-responsibility",
+  "audit-evidence",
+  "audit-financial-analysis-tool",
+  "audit-fund-tracing",
+  "audit-investigation",
+  "audit-knowledge",
+  "audit-planning",
+  "audit-problem-classifier",
+  "audit-project-capital",
+  "audit-report-review",
+  "audit-reporting",
+  "audit-soe-internal",
+  "audit-workspace",
+  "bankflow-match-local",
+  "casting-requirements-skill",
+  "chen-yiwei-perspective",
+  "confirmation-address-auditor",
+  "construction-inprogress-anomaly",
+  "cost-calculation",
+  "docx",
+  "excel-match-audit",
+  "expense-reimbursement-review",
+  "financial-due-diligence-checklist",
+  "gross-margin-attribution",
+  "inventory-valuation-wavg",
+  "management-suggestion-letter",
+  "officecli-docx",
+  "officecli-xlsx",
+  "pdf",
+  "rd-expense-diagnosis",
+  "reconciliation",
+  "regulatory-penalty-evaluator",
+  "voucher-pdf-split",
+  "xlsx"
+ ],
+ "files": 705,
+ "nonSkillMd": 658,
+ "nonSkillMdBytes": 8976487,
+ "filesDetail": [
+  {
+   "path": "accounting-entry-test/.gitignore",
+   "size": 1655,
+   "sha256": "c4a5e7ab5f8955be6346916b47052fe03f3ceefec7c1e1fed9fef995c992b5e5"
+  },
+  {
+   "path": "accounting-entry-test/app.py",
+   "size": 9877,
+   "sha256": "bc9a3a45cc1c0d5fcadf7a738aaac2f054f36a401f7dbae1be9c14fa1dc650ca"
+  },
+  {
+   "path": "accounting-entry-test/download_model.bat",
+   "size": 1556,
+   "sha256": "73aef7aff0ca5d6af408ee19bc906033a89b45c7f2630bdd8f8655cd5769e2d8"
+  },
+  {
+   "path": "accounting-entry-test/README.md",
+   "size": 17777,
+   "sha256": "9fb5b4b47aa3cd57e1696af78b3ea6edb7f202cfaba115a89a507a0c77c7363e"
+  },
+  {
+   "path": "accounting-entry-test/requirements-nn.txt",
+   "size": 1769,
+   "sha256": "ac0d32810ed852df324878294a6bf30432b328c6221c2949fa4a2b3838f154e7"
+  },
+  {
+   "path": "accounting-entry-test/requirements-train.txt",
+   "size": 1059,
+   "sha256": "8001f572e17ba458a63308e93fd9cba8d0589bdebe39e1cb47b86f0bff8160e1"
+  },
+  {
+   "path": "accounting-entry-test/requirements.txt",
+   "size": 2049,
+   "sha256": "966ceb1968508376e7f2fe2048cf04b37235ed12f72c2b9eda75e0d322a00c7c"
+  },
+  {
+   "path": "accounting-entry-test/run.py",
+   "size": 3255,
+   "sha256": "15bbefbe631ba9cdf28648516dc7d611f158c4ec8c9a31977910d547a3d3931b"
+  },
+  {
+   "path": "accounting-entry-test/SKILL.md",
+   "size": 16322,
+   "sha256": "e4608e379235f9cc14d9f1e3ec37d6470b355f6b0afbcf89cc22a962ebfc760e"
+  },
+  {
+   "path": "accounting-entry-test/start.bat",
+   "size": 825,
+   "sha256": "ffdb3244b00b9ef931e917e1a1c15dba066e7528a79e0cacbf40e059a16ae639"
+  },
+  {
+   "path": "accounting-entry-test/stop.bat",
+   "size": 424,
+   "sha256": "b08276a3f88aaed03824656303765bcef70e666035729a1c3cd67b406155da5a"
+  },
+  {
+   "path": "accounting-entry-test/.streamlit/config.toml",
+   "size": 116,
+   "sha256": "2d33979b7ac64e30f09df171829585c2f7c497253acadaaab9d102716873f0c1"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/.gitignore",
+   "size": 118,
+   "sha256": "a8e05909679aafdf7c66cf9ce521ed7c691138591605ad63c80a9557041a957c"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/app.py",
+   "size": 30393,
+   "sha256": "082ee2ae3b272899f23a16c887e90ecc7bb0485799318c9c9f17e052cb7fca90"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/main.py",
+   "size": 2735,
+   "sha256": "ae02cca860ca71a2d9371483a541dd2c3dfeaa4173d746a1f0d614edb0f35f2a"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/requirements.txt",
+   "size": 1536,
+   "sha256": "dca0422ec0885f0d36d1b85c3ad84d14e227ac6491579b86a58c4ceb91022f61"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/src/__init__.py",
+   "size": 46,
+   "sha256": "eac75b65293c96cd3cd49196fa986115b0f2bb153c8439ac9a1a6001ef086cce"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/src/config/field_mapper.py",
+   "size": 5274,
+   "sha256": "23017e51446ef16c4a9e37e31a8ddf8f045be61da195568848bd4900e33954c6"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/src/config/__init__.py",
+   "size": 68,
+   "sha256": "ddb4b46c21b7cf498a408301d5118944a6f5d31a2ac329909f8d77ac10c50b51"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/src/core/block_splitter.py",
+   "size": 6800,
+   "sha256": "5ad1b271e41f3afc3f6cb4da336e30d1ac7465709e695163d3d30a9411067ccb"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/src/core/cleaner.py",
+   "size": 6481,
+   "sha256": "6488ac76a1d57a8ffa9dffc05c7aa079c69d46c0b36e969b402314a598669e4c"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/src/core/journal_opponent_analysis.py",
+   "size": 9962,
+   "sha256": "c71d7fa43b374ad4d4929bd8b77ee624e1f8b117d79b4f5b0fa45a0b2ee563d2"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/src/core/large_block.py",
+   "size": 31892,
+   "sha256": "c2dfd1507257a0e390097a29d4c7046a2a89ce90e2d3fc9d260ece145967566a"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/src/core/matcher.py",
+   "size": 19712,
+   "sha256": "40da2c5014e1db327c8ba2f7bc506480af23654059f7bde0b6c68cf5d2d892e4"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/src/core/similarity_filter.py",
+   "size": 5772,
+   "sha256": "519a8a38263f462bd23f3116744b91ec84941828ac58d943ca609f9aba4265f1"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/src/core/small_block.py",
+   "size": 19847,
+   "sha256": "444a83cf30bbca8b234512dc27f5f60811a7c2d8be7dec950fc41fe3ee354d6d"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/src/core/subset_sum.py",
+   "size": 4996,
+   "sha256": "e5a723cb761878a978791a0d8af5f6ed4ae9d38c7b3f7a00af41beddba09c101"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/src/core/__init__.py",
+   "size": 81,
+   "sha256": "28a36ae52e96d5d0f4feb802e3cc02ff25181929fe4e1dad707fdb41de27cc58"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/src/models/bank_statement.py",
+   "size": 1257,
+   "sha256": "8523ddf59f618a17a19be1cd3ac00c9f22cd0868722f34f2601aeda48fbe8096"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/src/models/journal.py",
+   "size": 1555,
+   "sha256": "2b383ee68de4e99402d570a228a46555c53e86077064023a5dcd0c18b72edc66"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/src/models/__init__.py",
+   "size": 117,
+   "sha256": "0a8872e67c3c6fd468296038555ac3704f9540fc47ea8fa5aa56af5e5f3291a1"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/src/utils/date_parser.py",
+   "size": 2480,
+   "sha256": "19bc7fb2128ccb4033f381f9c4619a99d978c7225c3180457192c47563c3d2c7"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/src/utils/debug_logger.py",
+   "size": 1903,
+   "sha256": "a939493ecd349414f5450ed5ed5c574cbf8a665eca226267da9a430170c9d756"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/src/utils/name_vectorizer.py",
+   "size": 5492,
+   "sha256": "24ece7237901367d721e8cf47875553f36ba69a8de7b32beeb746ed4f5a3a5cd"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/src/utils/performance_logger.py",
+   "size": 3502,
+   "sha256": "aac3d010ca020affa04860abad8770f8cb1c834d666c60e51b8e9c0ff1e1fec0"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/src/utils/__init__.py",
+   "size": 79,
+   "sha256": "220563b705e40307ee28d768c21d5e8ac193d9bdcb6a3cad1c9d14499f4a5812"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/tests/test_block_splitter.py",
+   "size": 3521,
+   "sha256": "faba939a9df6b73fc944f2d26875643e4e26b2869060f869c93cce8d16cae458"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/tests/test_date_parser.py",
+   "size": 900,
+   "sha256": "9d85c4073ec867ea0d28937948496067dfe892d7d4b3f98e9baf0884e350e9f6"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/tests/test_name_vectorizer.py",
+   "size": 2583,
+   "sha256": "70d5033c20f5f84c4755ed21288e90262f42b5ee08a687b7b74201b1f6cdd07d"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/tests/test_small_block.py",
+   "size": 2240,
+   "sha256": "d9cad577e7297530dc8a4edda0370b3735ddc863600a37ba8918212565e5c1fb"
+  },
+  {
+   "path": "accounting-entry-test/bank_statement_matcher/tests/__init__.py",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "accounting-entry-test/contra_analyzer/algorithm.py",
+   "size": 18267,
+   "sha256": "7438955b1198db9a8f51527f8b9bddf50899c0efb352cdbd4264a8c7e44163cf"
+  },
+  {
+   "path": "accounting-entry-test/contra_analyzer/core.py",
+   "size": 34249,
+   "sha256": "8c84b02423507f82bd858c5b27e3e593dff5ae50a0d84f079c8819ae607a4823"
+  },
+  {
+   "path": "accounting-entry-test/contra_analyzer/memory_web.py",
+   "size": 2533,
+   "sha256": "ca2f97336c91967285c9dcd7965a29b329669f1ba44b49e43581e84e4238a5c4"
+  },
+  {
+   "path": "accounting-entry-test/contra_analyzer/occams_razor.py",
+   "size": 8668,
+   "sha256": "1c0fd6c60aed3e91a631d672b95f7a847619cceca4ec02716021c33b5282163c"
+  },
+  {
+   "path": "accounting-entry-test/contra_analyzer/ss_normalizer.py",
+   "size": 6757,
+   "sha256": "2d4a2a156a4f2011c68ff44e511bd71986d8d22d0e3c6082909f2a204fc1bde6"
+  },
+  {
+   "path": "accounting-entry-test/contra_analyzer/ui_streamlit.py",
+   "size": 36628,
+   "sha256": "7d2a0195692c74a6798f7ea76a6e4f4bc5cbd0826834decd35016c441ffd75ab"
+  },
+  {
+   "path": "accounting-entry-test/contra_analyzer/__init__.py",
+   "size": 532,
+   "sha256": "8067c764db29c6f47e1d8dec7efb4ee81bf9d9385397595522c0b862df972d73"
+  },
+  {
+   "path": "accounting-entry-test/docs/CSA_theory2.0preview.md",
+   "size": 17992,
+   "sha256": "005a483b33ead72da3a37cb4f2420c93198f079aac336717d4fb45f3405b11a0"
+  },
+  {
+   "path": "accounting-entry-test/docs/JET_theory.md",
+   "size": 24887,
+   "sha256": "1343070d8c072da0d610d1bada13c4ee712b21b6f8a6a7bd7d3499668ccd08be"
+  },
+  {
+   "path": "accounting-entry-test/docs/migration-test-report.md",
+   "size": 18772,
+   "sha256": "57214f2b6a05a4b03fa0e30d983d689e6f88f7f31cbe5d886b6026664c44b704"
+  },
+  {
+   "path": "accounting-entry-test/docs/technical_report3.0.md",
+   "size": 59828,
+   "sha256": "20965b61599abf8d652f74d7bfeb263b853e2e88800090a4cbc70929df52da88"
+  },
+  {
+   "path": "accounting-entry-test/other_tools/README.md",
+   "size": 4520,
+   "sha256": "0684cf132c8d927a81b055ed66d349db19a4f231f58bd0b0be2ec020d17a70a5"
+  },
+  {
+   "path": "accounting-entry-test/other_tools/ui.py",
+   "size": 14194,
+   "sha256": "bda56014b0f622011f671f6a90374360051774618d52981d51590da901164186"
+  },
+  {
+   "path": "accounting-entry-test/other_tools/modules/column_extractor.py",
+   "size": 77092,
+   "sha256": "a7e5885ffffce77b20f5adda228f3d57283ba3ca5e6765a2b72b89b1affe7d07"
+  },
+  {
+   "path": "accounting-entry-test/other_tools/modules/file_batch_tool.py",
+   "size": 17975,
+   "sha256": "01fe1d479dae1a33cee1e4304cf366531c37979ab54458b2f937c2e5e4803955"
+  },
+  {
+   "path": "accounting-entry-test/other_tools/modules/path_manager.py",
+   "size": 2141,
+   "sha256": "6fbb6fb113548ef3f823964b4cd0e142b679838bb4a169a85dd4fff1db134a24"
+  },
+  {
+   "path": "accounting-entry-test/other_tools/modules/pdf_indexer.py",
+   "size": 13358,
+   "sha256": "d6520b307ea30875e24e7fe42170060373ae0d17b9fbf0bc69c3a90e600271c8"
+  },
+  {
+   "path": "accounting-entry-test/other_tools/modules/pdf_merger.py",
+   "size": 15851,
+   "sha256": "2a8423a3398616aa33ca7c67a2fc8f7be65b79b9bc8c334c0e1cf0b969d30306"
+  },
+  {
+   "path": "accounting-entry-test/other_tools/modules/xls_to_xlsx.py",
+   "size": 20883,
+   "sha256": "70e24db7edf5143b3e2cba8255f46cdd84f1dddecdea003c25ef4a51dce8f9c9"
+  },
+  {
+   "path": "accounting-entry-test/other_tools/modules/__init__.py",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "accounting-entry-test/other_tools/web/excel_extract.py",
+   "size": 8295,
+   "sha256": "4e4bb0848914a563ef27431232a85ac649f422982d89c47bc774cae4a2e747b8"
+  },
+  {
+   "path": "accounting-entry-test/other_tools/web/file_batch.py",
+   "size": 11484,
+   "sha256": "c9de868901544e6c7d0e42adc01395547716b6489d17e8463138656ccd353801"
+  },
+  {
+   "path": "accounting-entry-test/other_tools/web/pdf_indexer.py",
+   "size": 7286,
+   "sha256": "31c635798d6f46e3f45bda82593718a690bd8b1c8f46582c6bc98ba4a5630221"
+  },
+  {
+   "path": "accounting-entry-test/other_tools/web/pdf_merger.py",
+   "size": 8506,
+   "sha256": "25ce00d147389db7805db98d2f8fc28d43f8d277fba50006b8ba904def94c269"
+  },
+  {
+   "path": "accounting-entry-test/other_tools/web/xls_convert.py",
+   "size": 7342,
+   "sha256": "1a7aaaa31d5cec29a448307d4c67201e89be3cd45d60abefe44f3a55ccc253af"
+  },
+  {
+   "path": "accounting-entry-test/other_tools/web/_common.py",
+   "size": 15250,
+   "sha256": "d37c24edd314da89905d874c03995fa8efa265b43493243eb38279cb4f63a0f7"
+  },
+  {
+   "path": "accounting-entry-test/other_tools/web/__init__.py",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "accounting-entry-test/pages/anomaly_test.py",
+   "size": 63488,
+   "sha256": "7c8f167b62edee571dfa410df14fb1f8fff368ec5fa38324b34696c69d824dae"
+  },
+  {
+   "path": "accounting-entry-test/pages/nn_training.py",
+   "size": 39430,
+   "sha256": "b881064eee7459f958a4f777da1cff28982c96d0c44b0562cef79dc37fadcf4a"
+  },
+  {
+   "path": "accounting-entry-test/pages/__init__.py",
+   "size": 28,
+   "sha256": "7104657cc2d48059381864c5ae1807c8985a263c444cb92094a6b75cfa67a9ac"
+  },
+  {
+   "path": "accounting-entry-test/src/accounting_anomaly/anomaly_detector.py",
+   "size": 29438,
+   "sha256": "1be5928aef30dd257ecde8c240413956f4a46ccfc58b4423ba1aaac9d323908b"
+  },
+  {
+   "path": "accounting-entry-test/src/accounting_anomaly/cluster_engine.py",
+   "size": 14293,
+   "sha256": "1b94ec381cf1b276ff540fd8b464fa30a62d0a1d0475f5bb2bb2639538c2efc6"
+  },
+  {
+   "path": "accounting-entry-test/src/accounting_anomaly/data_processor.py",
+   "size": 15238,
+   "sha256": "1d57d1fa36c1e56e533e1f4e320b47870b98977931cffa8e1c6972697ab878f9"
+  },
+  {
+   "path": "accounting-entry-test/src/accounting_anomaly/ml_classifier.py",
+   "size": 11233,
+   "sha256": "5b37ead376653e3d76429346188c07482bda70c56e9f42f7ccb8367c640d582a"
+  },
+  {
+   "path": "accounting-entry-test/src/accounting_anomaly/utils.py",
+   "size": 3437,
+   "sha256": "f011c4dc5e66b92e93885b2fb51e633dffd5e336f9af9d3ef8d9ed520158ed67"
+  },
+  {
+   "path": "accounting-entry-test/src/accounting_anomaly/__init__.py",
+   "size": 541,
+   "sha256": "501975b589f8dcf16b0344ea3271cfd12329c17893bd49c07955d0d70810157d"
+  },
+  {
+   "path": "accounting-entry-test/summary_cleaner/__init__.py",
+   "size": 3089,
+   "sha256": "b66351d7644f03f478f6b7893d0e617142423985f8292fd13f8dcef64cf147b9"
+  },
+  {
+   "path": "accounting-entry-test/summary_cleaner/nn/data.py",
+   "size": 8388,
+   "sha256": "444bbc751eb5e6ab053250ab127e61c7a2c0f1ea33aced15d7b42b71efe0f3dc"
+  },
+  {
+   "path": "accounting-entry-test/summary_cleaner/nn/inference.py",
+   "size": 18789,
+   "sha256": "a9d799d8d3de78f10bc8bb191943a09756bfa64d7a7f66fa22ded621ca1ebdb6"
+  },
+  {
+   "path": "accounting-entry-test/summary_cleaner/nn/model.py",
+   "size": 3398,
+   "sha256": "c134fa22bcac41d7f84cb6055bcc602f1244f4d1f68fc77e53af20c97a19838f"
+  },
+  {
+   "path": "accounting-entry-test/summary_cleaner/nn/model_loader.py",
+   "size": 5953,
+   "sha256": "a35a759b51d895ef2d8a5b2d6e9ac6bf70fc687cbf03e1077dfb29ad6bdcbc97"
+  },
+  {
+   "path": "accounting-entry-test/summary_cleaner/nn/trainer.py",
+   "size": 26756,
+   "sha256": "e16d171d9fe4e8271f762d888f0f634c2de12694a601f6141eb60d1713d8d5c4"
+  },
+  {
+   "path": "accounting-entry-test/summary_cleaner/nn/training_data.py",
+   "size": 46396,
+   "sha256": "ec5a9fed2586c62f600e806cc2a72f707aae2bde02baa67f1dd16188ed51ce94"
+  },
+  {
+   "path": "accounting-entry-test/summary_cleaner/nn/train_state.py",
+   "size": 1376,
+   "sha256": "f1af724e972c31fb8fb8bbaa269d1a7a5e91e9cb852f15cd53af9a9a309619d4"
+  },
+  {
+   "path": "accounting-entry-test/summary_cleaner/nn/__init__.py",
+   "size": 2910,
+   "sha256": "bb9b6ac6aeab9ba1f900a0faf348e0f40614418ef5ce132833e1593152f6a94f"
+  },
+  {
+   "path": "accounting-entry-test/summary_cleaner/v2/classifier.py",
+   "size": 48927,
+   "sha256": "64824b1543b9432fe8e285f9a3de70543f9bae99a5fa69344f13caa75ae51114"
+  },
+  {
+   "path": "accounting-entry-test/summary_cleaner/v2/config.py",
+   "size": 26582,
+   "sha256": "4f41e8d8c5e3d9d59f8b17801f2aa6e1318036f68efcd6b5810a36fe93c8337b"
+  },
+  {
+   "path": "accounting-entry-test/summary_cleaner/v2/correction.py",
+   "size": 23715,
+   "sha256": "dbd5466808a43d9b71bf32050695a2759456579dab30ebae4e51b170fc09ebef"
+  },
+  {
+   "path": "accounting-entry-test/summary_cleaner/v2/engine.py",
+   "size": 17306,
+   "sha256": "a8d43c9c56dcd3f1d6b9b85b36b789e4cb7092bff35dbacdc50af7874fbf17cb"
+  },
+  {
+   "path": "accounting-entry-test/summary_cleaner/v2/matcher.py",
+   "size": 9960,
+   "sha256": "b5ab895eeb1da6351206dc11c165d84b416b7cbc6855f9913dd090c957aec314"
+  },
+  {
+   "path": "accounting-entry-test/summary_cleaner/v2/memory_learner.py",
+   "size": 24842,
+   "sha256": "42aae9089535f49fb56cd3c19514dcfde4c4ffb55fb2a705f8d6d427101dda77"
+  },
+  {
+   "path": "accounting-entry-test/summary_cleaner/v2/persistence.py",
+   "size": 20190,
+   "sha256": "c900f77290d8bf5c04ea766e101a48220172654a0b3c576dee8f0a881e4b4e9d"
+  },
+  {
+   "path": "accounting-entry-test/summary_cleaner/v2/storage_utils.py",
+   "size": 4893,
+   "sha256": "6eb950d9b145e557b4453bfae2eb8ce10b98951f33effbfa4b54e20417795df6"
+  },
+  {
+   "path": "accounting-entry-test/summary_cleaner/v2/ui.py",
+   "size": 49002,
+   "sha256": "cde87cdf18d1106a0f326a7a31499a2c5082524df5475868ca8e19b678aaceea"
+  },
+  {
+   "path": "accounting-entry-test/summary_cleaner/v2/__init__.py",
+   "size": 905,
+   "sha256": "6e6ee17b8a94edf18529732fd8902f9cedaab0d3d0d6a1234050d60ab4f043ff"
+  },
+  {
+   "path": "accounting-entry-test/summary_cleaner/v2/assets/buckets_keywords.json",
+   "size": 9536,
+   "sha256": "e988190862a2d3b55f454684c1e58711a11cafdd7c4df5e3bd72a4300850d0b0"
+  },
+  {
+   "path": "accounting-entry-test/summary_cleaner/v2/assets/subject_ledger.md",
+   "size": 4666,
+   "sha256": "ece571016b035cc00e0d399c2631019095b718f0fcfa7e84bcf00318e2a56473"
+  },
+  {
+   "path": "asset-valuation-reviewer/SKILL.md",
+   "size": 43132,
+   "sha256": "9250e61171f53568167d896c3ed8e70d7ae1c7fa5b142de9bb389e6b70eff78a"
+  },
+  {
+   "path": "asset-valuation-reviewer/knowledge/assumption-check.md",
+   "size": 8691,
+   "sha256": "415ccad32fe7d51c9eb1347e30446628a350e294fc848dfde81e529c16de7ed9"
+  },
+  {
+   "path": "asset-valuation-reviewer/knowledge/auto-update-system.md",
+   "size": 6764,
+   "sha256": "bad45e8eb719757ba2f7a5abdafa63a1051018f2bffec29e3f091f55b3082bb5"
+  },
+  {
+   "path": "asset-valuation-reviewer/knowledge/check-definitions.yaml",
+   "size": 17614,
+   "sha256": "28f12d6d8a250e085eb0c699aad00a087aff90f509c1d157f9338fd26d6dd353"
+  },
+  {
+   "path": "asset-valuation-reviewer/knowledge/common-errors.md",
+   "size": 51524,
+   "sha256": "65385c747f6ed7b02e10f6b90aa99cdd7193a4e1e1ee698ff7a5ddc7a37502dd"
+  },
+  {
+   "path": "asset-valuation-reviewer/knowledge/criteria-compliance.md",
+   "size": 12677,
+   "sha256": "f2d8f6864e6c23533bc752781f6ae7c4175b50c5768993d5151bdda6c6df2438"
+  },
+  {
+   "path": "asset-valuation-reviewer/knowledge/cross-domain-knowledge.md",
+   "size": 10009,
+   "sha256": "b6b6165d45a11214f252383f8eaabad8824fc15143d33e2e8987e7b1445536f5"
+  },
+  {
+   "path": "asset-valuation-reviewer/knowledge/data-validation.md",
+   "size": 10061,
+   "sha256": "cad8397fa8f4b47a7b4494624be213f46c7756506a21b9f600e313c0978ec41c"
+  },
+  {
+   "path": "asset-valuation-reviewer/knowledge/esg-assessment.md",
+   "size": 6767,
+   "sha256": "992dacde4bb239f67fa6332517882e2243b878bd055bb0d92039b515821fb5e8"
+  },
+  {
+   "path": "asset-valuation-reviewer/knowledge/evaluation-methods.md",
+   "size": 20278,
+   "sha256": "52261637b85b5b2a67181f8df76bc64edcd55f5136c44f7de20620528d4b8b74"
+  },
+  {
+   "path": "asset-valuation-reviewer/knowledge/expert-perspectives.md",
+   "size": 8712,
+   "sha256": "adeede1abbdfd3615b11ebe59e780a1d64c02ad9ce82402f1e86d01a0e0e428a"
+  },
+  {
+   "path": "asset-valuation-reviewer/knowledge/feedback-log.md",
+   "size": 16334,
+   "sha256": "3a71ae86448495a9c903ac39e26daba1a81d3bef25e7d95183c5aadb38aa174a"
+  },
+  {
+   "path": "asset-valuation-reviewer/knowledge/industry-data-integration.md",
+   "size": 18915,
+   "sha256": "376247d5c8265db90c26dc6b78eab0c2017aa26791bca7a11e513b28916b2d16"
+  },
+  {
+   "path": "asset-valuation-reviewer/knowledge/industry-specifics.md",
+   "size": 23338,
+   "sha256": "1285ec7b34eb659adb84b288b474b89873460f2418ffd16c983a1fe61b86ee28"
+  },
+  {
+   "path": "asset-valuation-reviewer/knowledge/jewelry-assessment.md",
+   "size": 6187,
+   "sha256": "36fefb104bc7b90fec4d8786876bd394cd4e6d5f3f0b78b165492dc9cca10617"
+  },
+  {
+   "path": "asset-valuation-reviewer/knowledge/judgment-criteria.md",
+   "size": 14391,
+   "sha256": "777e57dacacc280a053260a8128316e83a75748d3eb471058154ee198d50f883"
+  },
+  {
+   "path": "asset-valuation-reviewer/knowledge/qsc-scorecard.md",
+   "size": 16039,
+   "sha256": "fa9aa3bdbda50b5c4e4ea7369d0f76ef44846ef18f9dd7903fdba474867ad936"
+  },
+  {
+   "path": "asset-valuation-reviewer/knowledge/regulation_map.yaml",
+   "size": 9173,
+   "sha256": "a9f693b47c509a7e27b394fb3af4e75fc3c1185cf3ad3e6f99b5daaded6d116e"
+  },
+  {
+   "path": "asset-valuation-reviewer/knowledge/regulatory-framework.md",
+   "size": 16389,
+   "sha256": "70904ec35c96790a7a360049d6c6b02d426e063008daf25efbdd684accf2f134"
+  },
+  {
+   "path": "asset-valuation-reviewer/knowledge/report-type-profiles.yaml",
+   "size": 4519,
+   "sha256": "9ef4547cca6e43d12d92bb5c6cdad0e879ef64c3ac58458cd0042fe929c2d7bb"
+  },
+  {
+   "path": "asset-valuation-reviewer/knowledge/review-checklist.md",
+   "size": 5829,
+   "sha256": "e5ef26e39b9bd106302061139b405485d55a3b0f1fef85032d5b22958ad9bea5"
+  },
+  {
+   "path": "asset-valuation-reviewer/knowledge/source-index.md",
+   "size": 10764,
+   "sha256": "506b519f38fdfbe4de1d67eb69e8ae0bf10fe55ed83633c520778444272d0ea9"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/file_index.json",
+   "size": 20392,
+   "sha256": "4df1124f66ff520cdee5d77843273429a2f1176e0bc2222aa06fa3f8cbbc5028"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/official-document-index.md",
+   "size": 1364,
+   "sha256": "e19d23f97cfb4797cbda6fdb57e298e7c681d48f19502b27d958743334342145"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/README.md",
+   "size": 1822,
+   "sha256": "55bd85273b6ef3adf577ee13c82ac1aa36feeaf318775e753e78e3287b381316"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/regulations/README.md",
+   "size": 4932,
+   "sha256": "1b697042a291095ae488771349038ca3c937db6776417ce483bb5c15a4abd966"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/regulations/不动产准则.md",
+   "size": 2811,
+   "sha256": "c92e32b81c65b2889b7ed7486339eae2167b501134f9f425c74fe511bacdaf65"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/regulations/价值类型指导意见.md",
+   "size": 4487,
+   "sha256": "aa186bf40c7385a95b65b8e7cc6a4045bf3dc84ee006786d11b764266c8a781d"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/regulations/企业价值准则.md",
+   "size": 4314,
+   "sha256": "793f95d5749a792b6c96bdc8c0f871de346b03f1cc8b931e171cf98b29b9c394"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/regulations/会计监管风险提示第7号（盈利预测）.md",
+   "size": 2877,
+   "sha256": "88719a45a3fa462d05cd0119b6dca850eb66fed1171bb973d84d1a2101098040"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/regulations/会计监管风险提示第8号（商誉减值）.md",
+   "size": 2890,
+   "sha256": "d30ed3f9e6a01affc29709b2911d4e36cd0b9b862ef1f85263bbbf107f5043b6"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/regulations/利用专家工作准则.md",
+   "size": 2653,
+   "sha256": "24e6ba978a605d56992b3f4f78f2e6ed7acd02d61316d9108236718ec3e02adb"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/regulations/数据资产指导意见.md",
+   "size": 3960,
+   "sha256": "43bc39bb214fa599fef4ca8942ca257eeb90cd2544de2ca45b5efcd95cd0d970"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/regulations/无形资产准则.md",
+   "size": 3704,
+   "sha256": "835221428c4b7d3fda74894e34f442cb2f603e217d5e076b6b69f648bf107210"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/regulations/机器设备准则.md",
+   "size": 2662,
+   "sha256": "b19ae5f1ac975fe9dad3249753772336348b62b76ef0a61cfac3cb557cd69f8e"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/regulations/核心技术指导意见.md",
+   "size": 4184,
+   "sha256": "2dd72baa482f42ec5a9e7379aa2a115ec7d56c0e92f0babc39a5d20ae9a2e658"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/regulations/监管适用指引.md",
+   "size": 3705,
+   "sha256": "5dd085ffe44d09fa238c158a307bdeadc6eb54e5f02f80312fca212aecdd70f3"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/regulations/知识产权准则.md",
+   "size": 2896,
+   "sha256": "3664998ee74d6bc3ade3c22494981ff01a1882bb4108b462a36fb858d88c955f"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/regulations/碳资产专家指引.md",
+   "size": 3872,
+   "sha256": "f39ca5f097a5182a7bdefb8e43559e57788629c1fd3b12579fffbce79b03a9ee"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/regulations/职业道德准则.md",
+   "size": 2616,
+   "sha256": "58a06a4dfc4a5946faad2b7454fe858696ea04460f1b37f79e366119a22f5b16"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/regulations/评估委托合同准则.md",
+   "size": 2443,
+   "sha256": "c7987c8578cb5291966aa6ffcffe1b7a00db695223977234b8dd06dfdf2e3afc"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/regulations/评估报告准则.md",
+   "size": 3470,
+   "sha256": "ec651c1052e773659c40fb8cb2f8de02d410df33d0918f2d24c977db2c0dbe0b"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/regulations/评估方法准则.md",
+   "size": 4037,
+   "sha256": "c5533cd5357bdffbec5e0964379ff4a11b2f5609304718c57b035bda17a1979a"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/regulations/评估档案准则.md",
+   "size": 2473,
+   "sha256": "6ddfef27883bfbf7ef489bc491ae287ddae3869234a010e161b5ca919e2e01bd"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/regulations/评估程序准则.md",
+   "size": 3740,
+   "sha256": "f175dacbf475a443ecae97682767ca2186d31c5e40a3efe755059c2ba056f4c9"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/regulations/财务报告评估指南.md",
+   "size": 3814,
+   "sha256": "7b5caa606f2663a231bbcd294b109d2268ef625ad8bf367bb7df9e029fb2d399"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/regulations/资产评估基本准则.md",
+   "size": 3328,
+   "sha256": "5e9961ebb004d2c2b7e251a9b804d90d39b4a2c97ec393338a6a8f305b84489d"
+  },
+  {
+   "path": "asset-valuation-reviewer/official_docs/regulations/资产评估法.md",
+   "size": 4207,
+   "sha256": "2e02a4ce1770d29a236d98543884e536920db140a3bd4d1e16476a6ff4f28fc3"
+  },
+  {
+   "path": "asset-valuation-reviewer/references/error-patterns.md",
+   "size": 11166,
+   "sha256": "9415024271f402fb85283bedf54a954482f6f848f6038082ab5e7da44bfa3fb5"
+  },
+  {
+   "path": "asset-valuation-reviewer/scripts/regulation_monitor.py",
+   "size": 12704,
+   "sha256": "1bcf5016f35535424440ecbc156cc48ce24cef95e7af3061c3f9b8c52aea9155"
+  },
+  {
+   "path": "asset-valuation-reviewer/templates/final-report.md",
+   "size": 3181,
+   "sha256": "194ff8bacbd64fa9fa70ca0a905efa96bd72c583c984f53974974f75cd35b5f0"
+  },
+  {
+   "path": "asset-valuation-reviewer/templates/final-response.md",
+   "size": 808,
+   "sha256": "8b8027fa7c7411afca0f83b03ac923c0bcd788a1b42889e2cdce98862bb56c2e"
+  },
+  {
+   "path": "asset-valuation-reviewer/templates/plan-confirmation.md",
+   "size": 888,
+   "sha256": "03b4c85966546689e34121cb9b53a045da42a440564f034cee7b979b67bd44be"
+  },
+  {
+   "path": "asset-valuation-reviewer/templates/progress-message.md",
+   "size": 428,
+   "sha256": "088a378e9dcb51ce793c1863567bd848b4ef32e63fa04365a733a5438182ee60"
+  },
+  {
+   "path": "asset-valuation-reviewer/templates/report-html-template.md",
+   "size": 7251,
+   "sha256": "df8f591510a10219b7cb61b430ce9b74e293c167e0a4057aa58bc203a533dae9"
+  },
+  {
+   "path": "asset-valuation-reviewer/templates/review-log-batch.md",
+   "size": 803,
+   "sha256": "de77ad50ec30e2de3320060c060c53168fc1613f1b28a8392bc18ebbaf13133a"
+  },
+  {
+   "path": "asset-valuation-reviewer/templates/review-log-index.md",
+   "size": 168,
+   "sha256": "da701ebdab0769d2576a877703481bbfadc6178c36266b13a5c8da14875334e2"
+  },
+  {
+   "path": "asset-valuation-reviewer/templates/review-manifest.md",
+   "size": 1653,
+   "sha256": "8041260fde51d855cd8f89e3f4bf4407827a1eda736af1957172b33454d468c2"
+  },
+  {
+   "path": "asset-valuation-reviewer/templates/review-state.md",
+   "size": 692,
+   "sha256": "03322a6d1f79099ad802bc4576e58f1827761638973fa050aa6d220e1b95ef26"
+  },
+  {
+   "path": "audit-annual-consolidation-notes/SKILL.md",
+   "size": 9815,
+   "sha256": "2a1a9a5759de035714e38b909ee7be7f5f96057e7752fa80ec9e804607597025"
+  },
+  {
+   "path": "audit-annual-consolidation-notes/references/example.json",
+   "size": 340,
+   "sha256": "82dc6f8b371d07e51c794e27a1f6fb36b7ecc151b33dc436e1a171db7f1bdcfa"
+  },
+  {
+   "path": "audit-annual-consolidation-notes/scripts/consolidate.py",
+   "size": 2185,
+   "sha256": "0216e6c07452614c1ecea684b8fe811dff060822e793b8b7ffd46b5da6bb57d6"
+  },
+  {
+   "path": "audit-arena/SKILL.md",
+   "size": 11096,
+   "sha256": "b0ae082bf0fda830b5437ebf687b56c55c07fee6c5c306dfd7a944aa167f5a86"
+  },
+  {
+   "path": "audit-arena/references/合并规则.md",
+   "size": 1078,
+   "sha256": "fd3df12abe62d9139e6039c77e6eae2a15a229a1bf2cb4c48bd84d786a26e45e"
+  },
+  {
+   "path": "audit-arena/references/赛马任务模板.md",
+   "size": 1029,
+   "sha256": "20716e7e19fa07f4f174134ddeab40643494fddd8a27dfa333dd2d0dd8022dab"
+  },
+  {
+   "path": "audit-arena/scripts/arena_merge.py",
+   "size": 4833,
+   "sha256": "bed89aeeec393976f3cdd6c1792ed4a42c60a0c7d93386fdbcc6427daea5f5d1"
+  },
+  {
+   "path": "audit-compliance/SKILL.md",
+   "size": 7954,
+   "sha256": "c9f7a632240f54b1827fe5ad7f4bd185ff6a38eaf97792ad6702ae5512329cb8"
+  },
+  {
+   "path": "audit-compliance/references/招标采购检查清单.md",
+   "size": 1111,
+   "sha256": "b26094179d8283e14404a4585a0e4285440407172744745e29c27db338866a4e"
+  },
+  {
+   "path": "audit-core/SKILL.md",
+   "size": 12461,
+   "sha256": "2bba67a0d6978d5ad089ee50dfc173801e55b1e2be53483c8e2a05a65090bf8d"
+  },
+  {
+   "path": "audit-core/references/任务单模板.md",
+   "size": 810,
+   "sha256": "695cf3ec8988b93abf04717d08e3f2daa9d6ae30f2ac5ecbced4fd0a823ae7f1"
+  },
+  {
+   "path": "audit-core/references/汇报模板.md",
+   "size": 569,
+   "sha256": "af9747a22d953adb2a13913f30a12faf766d82d022d69869bd5920b423372281"
+  },
+  {
+   "path": "audit-core/scripts/audit_checks.py",
+   "size": 5124,
+   "sha256": "7f4ac593d932980f1235224041e18f81b886b35367e10f18c9b1614a84b09fe1"
+  },
+  {
+   "path": "audit-cycle-inventory-cost/SKILL.md",
+   "size": 6670,
+   "sha256": "bb121c120ac2ffbaef6d7f5fa64bdd60e1ce321284a7f29e211fe7e261530279"
+  },
+  {
+   "path": "audit-cycle-invest-finance/SKILL.md",
+   "size": 7575,
+   "sha256": "132b16bc30458dedf063c4e0a9435481c966e041bbceb1852bf4b35610454819"
+  },
+  {
+   "path": "audit-cycle-payroll-expense/SKILL.md",
+   "size": 7391,
+   "sha256": "f9fb47a74d52566acc600f4d5ce2f4ff361ef8c949e0a715339dd22a7e32cfea"
+  },
+  {
+   "path": "audit-cycle-procurement/SKILL.md",
+   "size": 6561,
+   "sha256": "808538b9cda255091f7e6606ca3f3342007af0fb63badf721190d1647417f65b"
+  },
+  {
+   "path": "audit-cycle-sales/SKILL.md",
+   "size": 7460,
+   "sha256": "b3c7a1aab67a4685436ce8b24f38520021bd8c1c0b59106080829f6773e9a7c2"
+  },
+  {
+   "path": "audit-data-analysis/SKILL.md",
+   "size": 8917,
+   "sha256": "6aa3ec622f7f3c285512dc6a5523947e435eb7df91206e65967cab4f16a42222"
+  },
+  {
+   "path": "audit-data-analysis/scripts/analyze_workbook.py",
+   "size": 13221,
+   "sha256": "ad20ea95c0ae14452cec5fb2d03a1da22d4e80ee931cc359e58c82a83f644cab"
+  },
+  {
+   "path": "audit-data-analysis/scripts/duplicate_check.py",
+   "size": 2684,
+   "sha256": "5cc7a645ebe8a20dc4f445667a7612a415a67f327e0ddd217beb6e055e249c94"
+  },
+  {
+   "path": "audit-data-analysis/scripts/profile_data.py",
+   "size": 1996,
+   "sha256": "654a21c7f814d4c9ccb96fe61b75037cad003e296dc86cb58f40c58e46719175"
+  },
+  {
+   "path": "audit-data-analysis/scripts/water_reconcile.py",
+   "size": 2334,
+   "sha256": "3f310ee48f4293f56cea48cb2b44a5185385af52388064c1ef083a6c491b1240"
+  },
+  {
+   "path": "audit-data-verify/SKILL.md",
+   "size": 2161,
+   "sha256": "76f21db4cdeffbbf34d021cbfd29ecc8c2062e1fdf7be7b7dad1e75a1305519d"
+  },
+  {
+   "path": "audit-data-verify/scripts/verify_data.py",
+   "size": 5363,
+   "sha256": "ad4a5da93ed5afdbe98bd478adf70a8e4eeb2fbeecac49a3170fbd1d6d26db2a"
+  },
+  {
+   "path": "audit-economic-responsibility/SKILL.md",
+   "size": 4998,
+   "sha256": "6518aabe9310f9f4cdc9533e5cddaafe9fba562056f8d662b0188f13266832b4"
+  },
+  {
+   "path": "audit-evidence/SKILL.md",
+   "size": 7009,
+   "sha256": "4728d1c8505e82926460c45aca2145c050ba03907dde27f7f09af940117b9561"
+  },
+  {
+   "path": "audit-evidence/references/证据索引模板.csv",
+   "size": 922,
+   "sha256": "e3dbe149e2deee1307feaf320aff7f7d45eb8ecf12d8013bf88199be8db0d4dc"
+  },
+  {
+   "path": "audit-evidence/scripts/hash_manifest.py",
+   "size": 3342,
+   "sha256": "bdfa5fa8cb82fd5a789a4dc04ce07fc7991234834de3ef41ad5b810021ac9863"
+  },
+  {
+   "path": "audit-financial-analysis-tool/SKILL.md",
+   "size": 23852,
+   "sha256": "f749dbe58a333da903c237c506b2b01b660ecf316b181b60182e6140e1cc5d85"
+  },
+  {
+   "path": "audit-financial-analysis-tool/assets/report_template.md",
+   "size": 25115,
+   "sha256": "b6f89c80b63bb21f1db6e2deb7106bee8da2c2fafda12d1cd58fa7b51b2f34d7"
+  },
+  {
+   "path": "audit-financial-analysis-tool/references/audit_procedures.md",
+   "size": 11252,
+   "sha256": "53d312c3138bddd38d154d07aad0313a1073fde65662a2fffb9f727cf50bb426"
+  },
+  {
+   "path": "audit-financial-analysis-tool/references/data_input_template.md",
+   "size": 14644,
+   "sha256": "e7bfa3038a03a923cb3a68b4fb1df3790e997ecc054f9b03a2302f1892fb631d"
+  },
+  {
+   "path": "audit-financial-analysis-tool/references/financial_indicators.md",
+   "size": 8488,
+   "sha256": "4dba8c37a7d620871673064cc57f091439a555e2b90213e8a1d31e20a9bd1ac4"
+  },
+  {
+   "path": "audit-financial-analysis-tool/scripts/calculate_ratios.py",
+   "size": 24172,
+   "sha256": "237c33b15e82b7c718013365c7618896090a23afbbc7e3538fb0f8adda504f23"
+  },
+  {
+   "path": "audit-financial-analysis-tool/scripts/extract_financial_data.py",
+   "size": 17233,
+   "sha256": "f207831129c448ee072b4c1dd8893705f4440e2e5a435ed5662c369453c69c4d"
+  },
+  {
+   "path": "audit-financial-analysis-tool/scripts/mark_anomalies.py",
+   "size": 11165,
+   "sha256": "0a442e6244b7f2860023fa7f12552e1d16dfbc7dac0a5781d94ae7ee95fae111"
+  },
+  {
+   "path": "audit-fund-tracing/SKILL.md",
+   "size": 8368,
+   "sha256": "c9eb938f7f49bec7a5634c1ed4f96cb5bca0eeeac2e19d07f0aaa645bf567483"
+  },
+  {
+   "path": "audit-fund-tracing/scripts/trace_funds.py",
+   "size": 7424,
+   "sha256": "5eb98b112db628872c75882ea205fb99fa3a943d6c934412c6255bd33a1b3b9f"
+  },
+  {
+   "path": "audit-investigation/SKILL.md",
+   "size": 7674,
+   "sha256": "05fce8deb35ae2e746e6c18a137fba3cb35bcfd23a1d0bf91fe996448a0f3b3b"
+  },
+  {
+   "path": "audit-knowledge/SKILL.md",
+   "size": 7410,
+   "sha256": "ce31147409712bed635418a54fd2abe72166d04c82ec83a492d14b04dba5acbb"
+  },
+  {
+   "path": "audit-knowledge/references/法规核验表模板.csv",
+   "size": 731,
+   "sha256": "441f63e77672d9a3a631fede16bf5aa7a6542c8655bc3a7e4692551040bdc720"
+  },
+  {
+   "path": "audit-planning/SKILL.md",
+   "size": 7686,
+   "sha256": "072d3d87a4dfec56c5de67c66b03f331294832cabbf7c81fe833321e14d1e20c"
+  },
+  {
+   "path": "audit-planning/references/任务单模板.md",
+   "size": 957,
+   "sha256": "c565a3187a56057ce4265d362f68abfe1ecb239746a4358f990df894d815b553"
+  },
+  {
+   "path": "audit-planning/references/审计计划模板.md",
+   "size": 1095,
+   "sha256": "ab4036de16670192e1eb72354004b16f068e3a11790b3db64a6c5ad4597d4517"
+  },
+  {
+   "path": "audit-planning/scripts/materiality.py",
+   "size": 1885,
+   "sha256": "97a916586d8f918304a9268cb32dccecfd9d26dad341a30e255e1b67c97599e3"
+  },
+  {
+   "path": "audit-problem-classifier/.gitignore",
+   "size": 42,
+   "sha256": "a3b1779073ac9e5ed4bc9c6d77c4f28eed6bc64170fd18e445bb8553f3d0603a"
+  },
+  {
+   "path": "audit-problem-classifier/README.md",
+   "size": 10041,
+   "sha256": "ebe08c62f9e85d614d971e21aaae425f0e405ab774b6945162d871b91ea8b5c5"
+  },
+  {
+   "path": "audit-problem-classifier/requirements-dev.txt",
+   "size": 25,
+   "sha256": "0bf79d05826aa8569f65baab943e1e6c8874120d546d765c6137c747c3752e09"
+  },
+  {
+   "path": "audit-problem-classifier/SKILL.md",
+   "size": 9130,
+   "sha256": "94b3142cb89d6bdbabea659dd9ebe28da156e538931c80633e7f30f098d2f4d1"
+  },
+  {
+   "path": "audit-problem-classifier/test-prompts.json",
+   "size": 3747,
+   "sha256": "e707b38233a6b797a93d72553b0c790fd99dee64897d9ea09f28f08826f4cd56"
+  },
+  {
+   "path": "audit-problem-classifier/.github/workflows/v2-ci.yml",
+   "size": 1409,
+   "sha256": "2c09db16a31d79d069a831060b66e6feeb161f1d2ec2b22810a5f3109ec8d450"
+  },
+  {
+   "path": "audit-problem-classifier/agents/openai.yaml",
+   "size": 507,
+   "sha256": "fda54df0ac23a939eac65ad42ec6c1eba5f5bd829e997a6516ab67d88b096993"
+  },
+  {
+   "path": "audit-problem-classifier/docs/v2-migration.md",
+   "size": 4966,
+   "sha256": "6e9c076a8d9b613853d2495dfa88edbcce610ccbecc312df2097df53f92486de"
+  },
+  {
+   "path": "audit-problem-classifier/docs/v2-verification-report.md",
+   "size": 77235,
+   "sha256": "999e3f49d0f0e5d03f684c6d05dfc96a36d501cd0666a044aecd7f5016249e94"
+  },
+  {
+   "path": "audit-problem-classifier/docs/decisions/v224-invoice-audit-object-adjudication.md",
+   "size": 7756,
+   "sha256": "9d767894830ba2b80845ab9a3fb7e04816c59faecb57a79b6b237a6a21222359"
+  },
+  {
+   "path": "audit-problem-classifier/docs/goals/2026-11-17-zcode-v224-goal.md",
+   "size": 2795,
+   "sha256": "f76bc9368a9552e9c4dbb3e06d34f9efa7664f452bbb89f04a77625bb405d8f9"
+  },
+  {
+   "path": "audit-problem-classifier/docs/goals/v224-execution-ledger.md",
+   "size": 3983,
+   "sha256": "8b18ea3037c8cfe8311ac6c9908e20f57580e45e734e998493aafe5ddc2f3921"
+  },
+  {
+   "path": "audit-problem-classifier/docs/superpowers/plans/2026-09-30-audit-problem-classifier-v2-implementation.md",
+   "size": 22922,
+   "sha256": "7d5754f6c37c38f80c7944e8e90e4bb1ad1c06b02d4c2bf50a64693dad176417"
+  },
+  {
+   "path": "audit-problem-classifier/docs/superpowers/plans/2026-11-17-audit-object-grounding-v224-implementation.md",
+   "size": 22476,
+   "sha256": "98b946fa79057ce39c4c052e2d76b16b8d292f919dc3966caa539d920a898571"
+  },
+  {
+   "path": "audit-problem-classifier/docs/superpowers/specs/2026-09-30-audit-problem-classifier-v2-design.md",
+   "size": 16103,
+   "sha256": "7e82170f9625bee6fbfe480b8b01fb5ef08714197d517e2ce5658b0c689f1b15"
+  },
+  {
+   "path": "audit-problem-classifier/docs/superpowers/specs/2026-11-17-audit-object-grounding-v224-design.md",
+   "size": 17017,
+   "sha256": "fcaf467bf8eb3651fe5887b8805f6316afe5b6a8209ce71afecc5f1368d66766"
+  },
+  {
+   "path": "audit-problem-classifier/docs/validation/v224-holdout-protocol.md",
+   "size": 2916,
+   "sha256": "438e8f7979452d7161544fa55aa79adb13164e8591909742ce8edce1d97cb063"
+  },
+  {
+   "path": "audit-problem-classifier/evals/case.schema.json",
+   "size": 4440,
+   "sha256": "5efa9517a0ea7bbecaedc9b92b5f399e1963a7704893bc5a86d432ccd2b20e51"
+  },
+  {
+   "path": "audit-problem-classifier/evals/README.md",
+   "size": 4853,
+   "sha256": "77614a600c6a2dd864bbc72a4c8fa03fa89a9371b2b15286c2682ccfbb13626e"
+  },
+  {
+   "path": "audit-problem-classifier/evals/result.schema.json",
+   "size": 7432,
+   "sha256": "d56c987f833fb23f5419ef4dff3b61b3163199d90dee8cd3880b285e44cc524d"
+  },
+  {
+   "path": "audit-problem-classifier/evals/score.py",
+   "size": 32952,
+   "sha256": "66ffedc07a60b6158763211e332b6025fd5c019a239d8f5848104d38c70404e9"
+  },
+  {
+   "path": "audit-problem-classifier/evals/cases/amount-coverage.jsonl",
+   "size": 787,
+   "sha256": "ac0a5ba1f7e111e56392c80e663efee4a56455cabb2d188485648aae2a84b769"
+  },
+  {
+   "path": "audit-problem-classifier/evals/cases/classification.jsonl",
+   "size": 3190,
+   "sha256": "70dd559deb1f286c1e429ff956e92c9bdd26bcc916c836cdf9459910a6f1e30d"
+  },
+  {
+   "path": "audit-problem-classifier/evals/cases/evidence-wording.jsonl",
+   "size": 4217,
+   "sha256": "15d0e2e3fd2cd7cb1ae882f34b8ba484aed360aba65058401d161540a63b4ad6"
+  },
+  {
+   "path": "audit-problem-classifier/evals/cases/law-applicability.jsonl",
+   "size": 9454,
+   "sha256": "9778a2eb6d576d10d4a97eca2cf545223c260c94d672c57471b3614e446d968f"
+  },
+  {
+   "path": "audit-problem-classifier/evals/cases/report-format.jsonl",
+   "size": 773,
+   "sha256": "432fae53c2fc9a7a57505056cab6e08c68b9bad97b7b2d199e48e4e32cb379e5"
+  },
+  {
+   "path": "audit-problem-classifier/evals/cases/report-modes.jsonl",
+   "size": 6665,
+   "sha256": "88dc0976beefa4d5bbcc507e8b2716cdc90ffe7d46095d7188f21cde9b3f6a22"
+  },
+  {
+   "path": "audit-problem-classifier/evals/fixtures/failing-results.jsonl",
+   "size": 11178,
+   "sha256": "82c2179694584ea6b1945b54553da3831854207f1017338a4c6cb196e3e4d305"
+  },
+  {
+   "path": "audit-problem-classifier/evals/fixtures/passing-results.jsonl",
+   "size": 11780,
+   "sha256": "987f1024e1978c9bb2fc6816fc21710cf165925b42799eb9530d4fa78ea0a385"
+  },
+  {
+   "path": "audit-problem-classifier/evals/holdout/v224-holdout.jsonl",
+   "size": 19439,
+   "sha256": "6d8c7025b249a0b5e8fbf67fc832d7a026df6fc83508b2678d809b81e1dd6f50"
+  },
+  {
+   "path": "audit-problem-classifier/profiles/firm-default.yaml",
+   "size": 224,
+   "sha256": "235f99954b733bb43c028f10ea738f69f0a1eab722eb33c09e29f62751e0fff9"
+  },
+  {
+   "path": "audit-problem-classifier/references/audit-problem-examples.md",
+   "size": 462,
+   "sha256": "5d1884117bdf222eeddec6b34b2d59c0319733d9dc720dd948f78f5afe76013b"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws-legacy-v1.md",
+   "size": 31821,
+   "sha256": "32a43c4dd17a453d1c9725fe32e61bd5908e49447ba0538e3e7dba5a9ad58f8d"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws.md",
+   "size": 2609,
+   "sha256": "09c4b78518eccfeee7448086d8691139d75a23e20219090d95bcf1fe0eb44dd6"
+  },
+  {
+   "path": "audit-problem-classifier/references/management-suggestions.md",
+   "size": 241,
+   "sha256": "5959edff90bed9569151f7b64726b4f058b8e064582328fdbb7ba91a6363b4a4"
+  },
+  {
+   "path": "audit-problem-classifier/references/report-structure.md",
+   "size": 343,
+   "sha256": "c43fb7f42c49793f4d2e93ccccbce64696919e06eb1f563e9451b5f5cce85102"
+  },
+  {
+   "path": "audit-problem-classifier/references/cases/2026-09-retirement-center-anonymized.md",
+   "size": 1700,
+   "sha256": "b2a2377a17d16df95b3b963bf81c3418c1705157a82c0cff6df34783d0a3b44c"
+  },
+  {
+   "path": "audit-problem-classifier/references/cases/core-boundaries.md",
+   "size": 1564,
+   "sha256": "738c343b741db3544e5027ed25745e99e6752df19cc8af974748f9494bbe7bfc"
+  },
+  {
+   "path": "audit-problem-classifier/references/cases/README.md",
+   "size": 451,
+   "sha256": "b87ecd06bad8b88df5d4b93ef94e9ed1b35cbe7311797da164f1d78caa150aa7"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/README.md",
+   "size": 1352,
+   "sha256": "23584fceedb32c1a76f8a6ed0cd49b7db437ac74a1f8f546873051f6e21d08fb"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/henan/henan-gp-disp-county-gs-300k.yaml",
+   "size": 1574,
+   "sha256": "cb4faaae321070524ecc08bb649c44eb2fbd2115204b91a1730e39eb3af80023"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/henan/henan-gp-disp-county-works-600k.yaml",
+   "size": 1541,
+   "sha256": "740c06fe706e971e09cd0aebbb98ddcaa5d96a05a9a795d53aebf230807eca71"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/henan/henan-gp-disp-other-municipal-gs-500k.yaml",
+   "size": 1709,
+   "sha256": "3f48610cc37387f84c7d06aa1be0aa5ed5572fed4a6f07ed30a9f29d2f888945"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/henan/henan-gp-disp-other-municipal-works-600k.yaml",
+   "size": 1676,
+   "sha256": "049428f9139779c9caec2187c3dc76c677e3a9bdc7e07ecad6ce21d542e9ba76"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/henan/henan-gp-disp-province-gs-1m.yaml",
+   "size": 1580,
+   "sha256": "03255624fe9ebc59d466f635c500e8d91a0f39e39e75d16b10a06d5b6ee71689"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/henan/henan-gp-disp-province-works-1m.yaml",
+   "size": 1547,
+   "sha256": "006feece3ff9d5639b5cf2d665a2b445751e4a99604c5c10b5643d2c1f6b5f14"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/henan/henan-gp-disp-zhengzhou-gs-1m.yaml",
+   "size": 1614,
+   "sha256": "5a17413eba919d3057b05bec4eaab27cacaa1ee90b75fd3bec8452a52735aada"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/henan/henan-gp-disp-zhengzhou-works-1m.yaml",
+   "size": 1581,
+   "sha256": "c5a98a9a5c7ef1b73c650b19cfcbc0eaaf99d4e7a6656e1307ae519209e10a06"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/henan/henan-gp-tender-county-gs-2m.yaml",
+   "size": 1525,
+   "sha256": "4081a0442146ebc95f2297ca9514f26cec305a1c2591e041b65310e54e9ee33e"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/henan/henan-gp-tender-other-municipal-gs-2m.yaml",
+   "size": 1660,
+   "sha256": "9415ec387f4efbb369b85805c16a67c319bd7afc16eee3e33e3456392948abc5"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/henan/henan-gp-tender-province-gs-4m.yaml",
+   "size": 1531,
+   "sha256": "087f49b1df6a841e5e9222e1842b842fe496c0d029264dcc38abc95487a253a8"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/henan/henan-gp-tender-works-delegated.yaml",
+   "size": 1498,
+   "sha256": "120f4a19d5f61e6b7f0add220c7f216d66046cd6f343f409158bc6e1df64b84c"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/henan/henan-gp-tender-zhengzhou-gs-4m.yaml",
+   "size": 1565,
+   "sha256": "8cc4f6373458ec211f3b592637b25be49618c1acb9e287298fdc7df2f3410524"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/historical/cn-admin-accounting-2013-hist.yaml",
+   "size": 1184,
+   "sha256": "cf343b485132041c1d33dc0c12e8c26fa472b097966019485f916ddc7b1442e9"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/historical/cn-appraisal-commendation-2010-hist.yaml",
+   "size": 1166,
+   "sha256": "4d2e033ed86efbcf4c7aa7ea38f77f207faf7723bba50be90cf6bd488fbba1d4"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/historical/cn-basic-construction-finance-2002-hist.yaml",
+   "size": 1147,
+   "sha256": "696e3212a1183352d7daec473590856623b9ef4b487a369c4edd8526a5288371"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/historical/cn-integrity-2010-hist.yaml",
+   "size": 1101,
+   "sha256": "3ac81e0752499961f76a69db5665b62093b6a838dde4a2122b63f971dfa01913"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/historical/cn-invoice-2010-art21-hist.yaml",
+   "size": 1182,
+   "sha256": "50ff9f7431594c152449941cdf6a35e6b98d2a9d9ef3a28ecf5309bbe624a2e5"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/historical/cn-official-vehicle-2011-hist.yaml",
+   "size": 1168,
+   "sha256": "58628c993d49338be6daba17adc79f5e2d2b83c26065954cde766fde5c74e665"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/historical/cn-public-institution-accounting-2012-hist.yaml",
+   "size": 1232,
+   "sha256": "7679fe01c6932570df0c77c71e92fe6c57de4cc111dbc5125900f2580673fea3"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/national/cn-appraisal-commendation-2018.yaml",
+   "size": 1166,
+   "sha256": "a0e03c7f6a3e906c645db053d057f3c907768958870a14ceeff7dcf8cdb6c918"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/national/cn-basic-construction-finance-2016.yaml",
+   "size": 1125,
+   "sha256": "28e050890e1c6e1046e6474085fad4b12dbfb89f4632bc3997ce256e3c5ce786"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/national/cn-civil-servant-reward-2020.yaml",
+   "size": 1080,
+   "sha256": "8d7ae846f5325ca57e7daf22cc489aa99f1416a5f02300ed1282694ed3798955"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/national/cn-government-accounting-2017.yaml",
+   "size": 1285,
+   "sha256": "ad5270d0c600cd2b0cbc3803c10a92d0a3b19e995c7a5f4d71f215bef1b25188"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/national/cn-government-purchase-services-2020-art10-public-institution-ref.yaml",
+   "size": 1448,
+   "sha256": "320e0d0161a7aee34410aa3383e76b7ceca1e8b2138f9311440645b1b9b8cfa9"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/national/cn-government-purchase-services-2020-art10.yaml",
+   "size": 1133,
+   "sha256": "5c1d5a8fbabb8aa7bc4cc31e3adbd6219721fcfba312481042fa25ec0139d968"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/national/cn-government-purchase-services-2020-art18-public-institution-ref.yaml",
+   "size": 1535,
+   "sha256": "15ca89eeb61686d15462560bd726843a37bda84c1b568219f9947c997545ba2d"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/national/cn-government-purchase-services-2020-art18.yaml",
+   "size": 1222,
+   "sha256": "0eb2d496d6603debc26d458e3de4b8a61ab87106568b28ea74a5bb5803da297a"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/national/cn-integrity-2015.yaml",
+   "size": 1088,
+   "sha256": "5466b6b2467ee9bcbe7895048a381072b42ecc184089490f7d61d7ea0b0c10bb"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/national/cn-invoice-2023-art20.yaml",
+   "size": 1176,
+   "sha256": "72482ef71d1af845ff693777c18d4b7c70a117cdac740b0c45c738e24f550886"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/national/cn-official-vehicle-2017-public-institution-principle.yaml",
+   "size": 1282,
+   "sha256": "e15286de46915af1d8126367891503ab52480ef0a550888d3406eea87d0efb3b"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/national/cn-official-vehicle-2017.yaml",
+   "size": 1138,
+   "sha256": "dd29601587d520b077d32d7f93fb6bd011e554ecd7c8b0c7cf249d80868f24f2"
+  },
+  {
+   "path": "audit-problem-classifier/references/laws/watchlist/README.md",
+   "size": 511,
+   "sha256": "1d6359f16663017e924813742f57f42309930fae65ce81ddc131c05a1c441ea4"
+  },
+  {
+   "path": "audit-problem-classifier/references/management-suggestions/index.md",
+   "size": 5607,
+   "sha256": "dc64ce50be0f673a88e6dbd0e3ffd9035a97c3c13a6765394ddd83ac349ff8bf"
+  },
+  {
+   "path": "audit-problem-classifier/references/report-templates/classification-report.md",
+   "size": 1729,
+   "sha256": "f9c231e8cce77c3cbb8ed7e216b10e53a667b9294ba7b2b51db4ca68df8febf6"
+  },
+  {
+   "path": "audit-problem-classifier/references/report-templates/special-audit-report.md",
+   "size": 5761,
+   "sha256": "986854419ec568927018029e00b946e8076312c507ee4b163f921d98a3bdd3be"
+  },
+  {
+   "path": "audit-problem-classifier/rules/classification.md",
+   "size": 6815,
+   "sha256": "d456f26838518d05bfcbd47603307615582c4232941f73a357849d0fc14f2664"
+  },
+  {
+   "path": "audit-problem-classifier/rules/coverage-and-amount.md",
+   "size": 2048,
+   "sha256": "4afdf5f529509aa94984fef3163161829ba96a2e07d2fb69bed1c6a430de6862"
+  },
+  {
+   "path": "audit-problem-classifier/rules/decision-gate.md",
+   "size": 2797,
+   "sha256": "06040c6a47695c3dfe3760fdf18a8b342e7d30f74f159dc741d56a9646038d74"
+  },
+  {
+   "path": "audit-problem-classifier/rules/evidence-and-wording.md",
+   "size": 1575,
+   "sha256": "c58a542b2f00df261a5692450a545551eb0d28d454c9379b78b6ec0e7b3d11eb"
+  },
+  {
+   "path": "audit-problem-classifier/rules/law-applicability.md",
+   "size": 6658,
+   "sha256": "5ed9b9978a9dac046f11766b4159d58436126b7a20cf2012eab7b29efa9fa32b"
+  },
+  {
+   "path": "audit-problem-classifier/rules/report-format.md",
+   "size": 1302,
+   "sha256": "b9ea3b5e8d96ef775a0c9735f6992e95e1f602a79a46b9c324632d91bbec05fa"
+  },
+  {
+   "path": "audit-problem-classifier/rules/result-contract.md",
+   "size": 19350,
+   "sha256": "113f1d6b5b1e18aa55fd97d491fc30c1944e86943031d82c422d3d89f91f386e"
+  },
+  {
+   "path": "audit-problem-classifier/schemas/audit-object.schema.json",
+   "size": 2697,
+   "sha256": "b69027dcb783a397b22f425f57c2c83aa3eec276468d0eca929291b4bceeb689"
+  },
+  {
+   "path": "audit-problem-classifier/schemas/finding.schema.json",
+   "size": 3548,
+   "sha256": "cb1182f92511e7db9b4c63e388e0b2c99c643c71dab0597e5edea6a93044c83d"
+  },
+  {
+   "path": "audit-problem-classifier/schemas/law.schema.json",
+   "size": 6246,
+   "sha256": "08a55767e99c461ec9161426176ea08b21d8e651320c235a92dc93f33146cbf8"
+  },
+  {
+   "path": "audit-problem-classifier/schemas/project-context.schema.json",
+   "size": 2518,
+   "sha256": "70ee49bd0a7fa220fc60fae2dce7f1d286a20ef80533e0cb5e1d795be7e86645"
+  },
+  {
+   "path": "audit-problem-classifier/schemas/source-record.schema.json",
+   "size": 1301,
+   "sha256": "60acd0c31c22a57f53f879d77c02a85c19ff66b42d6bf6c2aa37485275d6cafd"
+  },
+  {
+   "path": "audit-problem-classifier/scripts/audit_object_grounding.py",
+   "size": 15971,
+   "sha256": "4dffc141fca854ee7a449a44af9aa94234c887af795e4c4f63096abcf01db990"
+  },
+  {
+   "path": "audit-problem-classifier/scripts/classification_emission.py",
+   "size": 23460,
+   "sha256": "1964641838838f30c0f0e28fd32b5de81d86036cbebc6f4830374f2a1be0b068"
+  },
+  {
+   "path": "audit-problem-classifier/scripts/conclusion_grounding.py",
+   "size": 11335,
+   "sha256": "124414ccba4ad5ce89567695052e8bd1bbc5468092bcc9290baacb26e34a8d11"
+  },
+  {
+   "path": "audit-problem-classifier/scripts/law_applicability.py",
+   "size": 16137,
+   "sha256": "0d263e96de0d706eb227bcc98fb89c3f32b9c917d6eb720a7484af3036b4db18"
+  },
+  {
+   "path": "audit-problem-classifier/scripts/report_format_lint.py",
+   "size": 1611,
+   "sha256": "d8f32006ddef0ef01838f144a45adc175cd557fecd7802609bcdb819404fc430"
+  },
+  {
+   "path": "audit-problem-classifier/scripts/validate_v2_data.py",
+   "size": 3994,
+   "sha256": "114b575c4835ab63e415c205471baec3c34f150f2e32d71fca78b76df370799c"
+  },
+  {
+   "path": "audit-problem-classifier/scripts/verify_skill_delivery.py",
+   "size": 3746,
+   "sha256": "283d7c7e316366ce651d1ae03e956374c741f0867a0c677b7e36ef3bf62b5c3e"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_audit_object_grounding_v224.py",
+   "size": 13290,
+   "sha256": "95634478f6f5fa50e73c918083d10dd1bdfa240c8866b847c59cf17198bad2c1"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_audit_object_metamorphic_v224.py",
+   "size": 4763,
+   "sha256": "bcc4440e34eed6babaf38324e9259a646d30c484c9f437c7d1ce9a1cd8c0ad35"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_audit_object_schema_v224.py",
+   "size": 4402,
+   "sha256": "1e9d9cac6d74d903fb7e5e5e0b8f3b790943c9441079353f9f638577a2ceab80"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_classification_emission_p0.py",
+   "size": 6421,
+   "sha256": "4162db4aee69c83f3129711c3c32c2a59de1f4fd3a96198878632282231d4d16"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_classification_emission_v211.py",
+   "size": 5403,
+   "sha256": "3830f4a4c0923bceb648c66eba44277fe32524c092e237b0b279bf08aecd72b6"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_conclusion_grounding_v222.py",
+   "size": 7100,
+   "sha256": "1bc39b31a394df7affc29630b265d25460f21d9f85a92965be8a3a2eabeb4b12"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_eval_cases.py",
+   "size": 3258,
+   "sha256": "a6d0d462e85d1d11c2cf79724ebac9d5db3b192def8e5954c0a7d1e6cd53c46e"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_eval_contract_v201.py",
+   "size": 5136,
+   "sha256": "6f575e4bb82fab1077b81b376004c77ac5f0fc46f439ef469c293fe051e0fb5b"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_eval_contract_v202.py",
+   "size": 1682,
+   "sha256": "718b238f5b9b0f8f26f898fb0899051e73f8642666b9efa9ff2893976c63127f"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_eval_contract_v203.py",
+   "size": 3872,
+   "sha256": "53b7d7711860608837ae12eda0de59210c3b3863dc19eac4faf425a7bcca2a13"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_eval_contract_v204.py",
+   "size": 8162,
+   "sha256": "e5741536c60bbbbdc565aa47720ffa644a993872f6b41d1469c398840a4744b5"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_eval_contract_v205.py",
+   "size": 4893,
+   "sha256": "c2bf2e736884eee3dab9580e893dd8cf9f9ca3ddb8c4404491b944dde3b29cdf"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_eval_contract_v206.py",
+   "size": 4309,
+   "sha256": "bf98acf7b74ec7391508bfd4442cdcd242e2940765fe2d43d102a93d9ecbca3c"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_eval_contract_v207.py",
+   "size": 2896,
+   "sha256": "bcfb97aa353d9718044b3150aeebf02491860e5ca20411221960f5ae7aeccb6f"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_eval_contract_v208.py",
+   "size": 3369,
+   "sha256": "21bcf5dfe190add9dfcab93935ce04c3a27b907bc9541bba2f436550506b4569"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_eval_contract_v210.py",
+   "size": 8134,
+   "sha256": "07c38483d4cdf885ab4dfd99d5483a7f9f9218cb3dadf046beff96b201439677"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_eval_contract_v210_r1.py",
+   "size": 9818,
+   "sha256": "3e595efa5f8251cf43d65a2cf436e45649cdf0b729b59b9fef475d5d01ed8ec6"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_eval_contract_v211.py",
+   "size": 5396,
+   "sha256": "4b5f43fadb2edd229b6deda575b771dc779dd555c3bb15cd0a8b3c7e4073df88"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_eval_contract_v224.py",
+   "size": 6472,
+   "sha256": "8dc1a2af344b5f079bcc933fe93c136a3004a89c2ccd2df116582826f366391f"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_eval_scorer.py",
+   "size": 5480,
+   "sha256": "d9bcf9df591670a26d920368d9e7903be4347d105bc08ddd48824752a9f11dc4"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_gate_d_r2_fixes.py",
+   "size": 3817,
+   "sha256": "5998868737180286e957e8ec1172872c1521f9d508799aa1e12feb0b9bf9b7e0"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_gate_e_core_remediation.py",
+   "size": 7610,
+   "sha256": "db56b42a1be4244e68145af9e8553282e5d2667f93535902ec4f183fe3677a0c"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_gate_e_final_coverage_v209.py",
+   "size": 1488,
+   "sha256": "6553aa946639ad0c1314f23d127d84393db242aaa5fea4f1da06036414018723"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_gate_e_final_graph_v209.py",
+   "size": 2729,
+   "sha256": "80b3849273be69813807f45ddcb1429862a742c8650e2bd3a071da296ced0e14"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_gate_e_final_law_v209.py",
+   "size": 7268,
+   "sha256": "bee6d54002889ea664d1944aae760ae24c4b330fffeeeed21e375fd3d4c5aec7"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_gate_e_final_result_v209.py",
+   "size": 4038,
+   "sha256": "711fddc04e0f01d1fe4f61c2c837d4a45559482cdcd00a2475e7f653fb264212"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_gate_e_misc_remediation.py",
+   "size": 1164,
+   "sha256": "96de5f67f1e17a6abc572e4936519d2078b567e7cb0ec8ed10925443cab33a06"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_invoice_gate_v224.py",
+   "size": 8394,
+   "sha256": "4e8fd5801edac6e3462b6169c270ac1b17c6c1d6844fb48194975d17406865db"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_law_applicability.py",
+   "size": 8473,
+   "sha256": "77fd6bd47797047118d84ab277e1d0d1b76bd8a9f9c3eb39afc67a9433f7381f"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_law_library.py",
+   "size": 6479,
+   "sha256": "5e685c861fae4552384aa2d0304d1d44a4646664d91aca513eeeedbe275a70f6"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_preflight_v223.py",
+   "size": 23690,
+   "sha256": "91d908f08b4096c7a452b14ac6f6434b1ad5bf7ceac2f9c3fb2c79f2934113da"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_reference_boundaries.py",
+   "size": 3043,
+   "sha256": "f89350f321a5461ee7bfada60ab8d3ebd31739b81d37517dd6d3000c6baed92d"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_release_contracts.py",
+   "size": 2114,
+   "sha256": "b9aaec857b81dac4b612b9633c2d6cd509bc56a0b6b20a7f22b6fcc09de9e06d"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_report_format_lint.py",
+   "size": 1859,
+   "sha256": "7e1a451e848685b052e99ad526645a4f3fe338a5dc84836694dcdfa62ff2d710"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_rule_contracts.py",
+   "size": 3838,
+   "sha256": "2f291360025828f468c434136223da03a791ef86efeffa5fc832734d7b5c200f"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_schemas.py",
+   "size": 5279,
+   "sha256": "b13374c7dd007edec9703c442220af5febe1256b655e47524eb378a58a5e4a47"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_skill_runtime_v224.py",
+   "size": 5690,
+   "sha256": "1d1a91913f9cacc0ccbe7fab2e2641ad3d49bd153be108e29f88c9c889d737f9"
+  },
+  {
+   "path": "audit-problem-classifier/tests/test_v224_invariants.py",
+   "size": 4104,
+   "sha256": "ad6886a0fd69f96904cf745e108d450e050f274d386a74c9a730cbff5a002297"
+  },
+  {
+   "path": "audit-problem-classifier/tests/fixtures/valid-finding.yaml",
+   "size": 318,
+   "sha256": "4c6b6eb080cbbb451765603ef08412ddaf338fb2d7a6022d7f1263578b082be9"
+  },
+  {
+   "path": "audit-problem-classifier/tests/fixtures/valid-law.yaml",
+   "size": 783,
+   "sha256": "d3336216a4b2e432b431b3c7a0b11ebcf9320e476327696a885338813ba58f1a"
+  },
+  {
+   "path": "audit-problem-classifier/tests/fixtures/valid-project-context.yaml",
+   "size": 274,
+   "sha256": "7dd1df8cb4d2a876cade23b8c36208bbd5d3def59f76d422442e6ca053e4a8f8"
+  },
+  {
+   "path": "audit-problem-classifier/tests/fixtures/valid-source-record.yaml",
+   "size": 178,
+   "sha256": "707091a5d6a0f6cc68c620ce02bd463cbcd28136de11e5f432ad132e64b46261"
+  },
+  {
+   "path": "audit-project-capital/SKILL.md",
+   "size": 5907,
+   "sha256": "da8c9eab4e04b05ad58facc1c16567b864903b5bdd64ac068c79812417d2db41"
+  },
+  {
+   "path": "audit-report-review/SKILL.md",
+   "size": 8771,
+   "sha256": "e4d61cf8714fb52f1c053c4656f5040c869b84db779e907fb7ade07b12f03202"
+  },
+  {
+   "path": "audit-reporting/SKILL.md",
+   "size": 8095,
+   "sha256": "a18652ea9a5443e22a4d2b2deef7527f2a7231cdedba15c4137485cf228a00d0"
+  },
+  {
+   "path": "audit-reporting/references/审计报告模板.md",
+   "size": 753,
+   "sha256": "bd3a7e2edd3a8e655e9132d17878f7a3ee5102b3cf638fea889a0d9516237b18"
+  },
+  {
+   "path": "audit-reporting/references/底稿模板.md",
+   "size": 543,
+   "sha256": "01b88c82f55b566da19138ed6d44c297abf1dac70256feb559af9263f37f308a"
+  },
+  {
+   "path": "audit-soe-internal/SKILL.md",
+   "size": 4849,
+   "sha256": "338cf910f1948ca98e30ebacf5b7fcb111f1640ce6bf2fadf255b79341860019"
+  },
+  {
+   "path": "audit-workspace/SKILL.md",
+   "size": 7669,
+   "sha256": "622b61f1ca7f083e651b967ad0bedbf3e49ac3e2e83df22fe4cd51e82bcc6e59"
+  },
+  {
+   "path": "audit-workspace/references/项目卡模板.md",
+   "size": 697,
+   "sha256": "483958194cae4e8c6e62a0b379cdb4d5ed3d9b21b6c153f8cd6632b677835624"
+  },
+  {
+   "path": "audit-workspace/scripts/control.py",
+   "size": 7830,
+   "sha256": "05a98f3e4c3a78dfcab80113aed7b1e3a4cb3693aa8748d59cf5ed657aeebb3d"
+  },
+  {
+   "path": "audit-workspace/scripts/new_project.py",
+   "size": 3078,
+   "sha256": "10c627d923877568530e51a2a82f34a02233a765680f44cdb4b7c7a43578a1e2"
+  },
+  {
+   "path": "bankflow-match-local/SKILL.md",
+   "size": 18793,
+   "sha256": "fa7219a0441f4360eb4a08b14c69afccf5df658b58293fca6e5595104188eefb"
+  },
+  {
+   "path": "bankflow-match-local/scripts/two_way_check_local.py",
+   "size": 37615,
+   "sha256": "33842a6b49c5ca656eabe7e798de7311cf5691c0a0d1414bc24f0f2237f7e934"
+  },
+  {
+   "path": "casting-requirements-skill/SKILL.md",
+   "size": 12625,
+   "sha256": "6af9535aca85fcd8faf6cd5aa3bdb26841b131fca7b9228f2336e6629aa01eb0"
+  },
+  {
+   "path": "chen-yiwei-perspective/SKILL.md",
+   "size": 20620,
+   "sha256": "50fd1079ebe5a9ccee130e6f9ecc6d2d89462b59225e6840f59945ac75d92f68"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/extraction-framework.md",
+   "size": 545,
+   "sha256": "3723ff98d2ab5720caa01aa2efcea58ece9bab1917627cf77bf91732c3979390"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/research/01-writings.md",
+   "size": 31787,
+   "sha256": "f5719a4bede1d9da05d5ed89b0b74de02fb79ab09231fe6dfdd3c1a5d351aa8d"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/research/02-conversations.md",
+   "size": 14807,
+   "sha256": "3e8a6c5f85c2e048674fb0bcdb28c48c32ab16baefa3070618e942a8b33cb7ea"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/research/03-expression-dna.md",
+   "size": 19132,
+   "sha256": "7fbc80e35ffba80d271e91dc6f97a8b1127c8e502d32025187e74f7d3b3d9bef"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/research/04-external-views.md",
+   "size": 2725,
+   "sha256": "7eadef7748b887fa63dad609fa0cde44793a204d3fe034a4eedd35be7fd891ec"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/research/05-decisions.md",
+   "size": 3383,
+   "sha256": "605c4b8acccebb36b3eff76751a38b09c6b8f0de5fddcc6753e360e7823d8c3f"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/research/06-timeline.md",
+   "size": 2846,
+   "sha256": "feb85059bd4425ab384dc5ee4862755e6d8459d519ca3e5d4d7aa48c23374f15"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/manifest.json",
+   "size": 8739,
+   "sha256": "b8c327479a553fa55b594fefdfb3b588c2eca319088b7ca0fb39593f0d51f385"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/01.md",
+   "size": 7086,
+   "sha256": "ad2f8afbd64272f35c5edd958e65c64c2fe9f0373f17cd2b369825e35488f247"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/02.md",
+   "size": 13368,
+   "sha256": "62263b9ffae9967791042758a135b030b7173e4bf30111a1a60f6575681fafe4"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/03.md",
+   "size": 6699,
+   "sha256": "4926e8717717f79198b6d871b83ae12284497985a859d89e0247cba96a6922ce"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/04.md",
+   "size": 8107,
+   "sha256": "4f4fd23fae47f4a8abee9df38c9ec7839e2f1b51528f424a8c26951ce563fc86"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/05.md",
+   "size": 10680,
+   "sha256": "8c6a86cf3f853391d84a22b94a39d98ed9ec8ae923f250b3907a0b57b19e4359"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/06.md",
+   "size": 8931,
+   "sha256": "05d5af529a637076fab4739c569e9b3c82784eff8bbf830be8e4a00be0c7a414"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/07.md",
+   "size": 11061,
+   "sha256": "39628d85b8dd1a7211000a2175698be73741cf54e05f3075d9d004b41b99d609"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/08.md",
+   "size": 21556,
+   "sha256": "09091a74f83ae3a06b484ad1f78a748350e5a091dac132c7934775e9377b09a6"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/09.md",
+   "size": 16591,
+   "sha256": "b2c1b86076f35ec664a081cc0f0294e012e911c7413fb7c641ada7151a2cd5d5"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/10.md",
+   "size": 9387,
+   "sha256": "2edcb27f9d21a31c16973b2d4dd04c11a36a8939d3113e730fbf3d173b1195db"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/11.md",
+   "size": 6584,
+   "sha256": "d4b7351430fba857cd84e9cc372b139c76a5e5ba46158c2d2bd0c8789926a4df"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/12.md",
+   "size": 8058,
+   "sha256": "c23201db4d277fad29b9e01c3f45bd4a2caa031770c48bb17c84f4d026cf7c51"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/13.md",
+   "size": 6055,
+   "sha256": "f119338e41f35c3357ac8842f3ad7b4f6418265b79e3662f112eb3355d1bba04"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/14.md",
+   "size": 33573,
+   "sha256": "c4bb475c93c50efcd21813971c76e8e9cd35e165721a030730d758b0b6a42cf0"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/16.md",
+   "size": 6906,
+   "sha256": "9a7c0465d6f6e7c709341213a193788ed5984a2c3ee536df69b968ba39f6cc26"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/18.md",
+   "size": 8157,
+   "sha256": "52fc0d01b75a5596735b1e30f0b0bbfaf3b98ee441cb4a08cc638aa00f022672"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/20.md",
+   "size": 11025,
+   "sha256": "2b63d36962f05a73c2c798d60a43031ce161e24db11287990c4eeb7bec3bf105"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/21.md",
+   "size": 36773,
+   "sha256": "cd25dac7e2cb4b27414b687d8f3a430a806e2d4d68ab2f9b833fd57ba7369319"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/22.md",
+   "size": 60879,
+   "sha256": "61680b77f344fbc9ffcca2f5ed32e14623b8fbe7abde8b2cec39f81dd879e36e"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/23.md",
+   "size": 24898,
+   "sha256": "5b047eccea2cd672a04e7ca32bd9598bb7196f22280d6f275023c83daafca29d"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/24.md",
+   "size": 31492,
+   "sha256": "592de6f871a401553d2b97c47301780b3e6655f3c20bf815dc2209af4f0736c2"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/25.md",
+   "size": 68749,
+   "sha256": "c0d5c100145405dffcfa9879fd6ca7ae34d0c7a6933b21889270074f262322bd"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/28.md",
+   "size": 7105,
+   "sha256": "a8722c2100583ef4c6573c01c56d16750e4897930b47065163920a602f03db9d"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/33.md",
+   "size": 28789,
+   "sha256": "cb0279888f0657fb6e3613fe555f8d0e4fe4239b8b064eb6c03adfc407270ed4"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/36.md",
+   "size": 5814,
+   "sha256": "2b213d059007b11612d05a0ab97176d3716bda0a48c9768cc21174b044a32972"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/37.md",
+   "size": 75248,
+   "sha256": "7dda00363a01a7868375e664c7e25be709c99193d0f281b71651c1f81b2a381d"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/38.md",
+   "size": 9772,
+   "sha256": "8358181986a7160090f0ac6764f54778d07a2fbad6e27ae4ffd87c7fb45f1a91"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/39.md",
+   "size": 32212,
+   "sha256": "4077bc5c926b2873377b8754c3d5cb9cb5ecde631000f976ba7f660304516b75"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/40.md",
+   "size": 9166,
+   "sha256": "97c6e167212510efc942acb5a3a87fdba1092fdc46553bd8037d3a5e36a3d650"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/41.md",
+   "size": 15601,
+   "sha256": "2ad1d140813e97c7de86dfbbb5b90dc9cd7cb598d12a7a836755728861e92041"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/cas/42.md",
+   "size": 14853,
+   "sha256": "d9aba818e4398853635a0a4515ef9fdfa21d1562e64634d908ecb2bb4a84e4fe"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/casi/01.md",
+   "size": 14059,
+   "sha256": "ec99904b2e6e32803882c48ed35320c99d07ae8f4dd84a19291d8ceefe89d572"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/casi/02.md",
+   "size": 9947,
+   "sha256": "86f676db7e7dfd1f43085ecddc642fdaf2733b959f55e71aa9eb54701b8816eb"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/casi/03.md",
+   "size": 11659,
+   "sha256": "318d61c38039fc31c1f6fdc4865a70c04ced6c149f938b7792701585308f4305"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/casi/04.md",
+   "size": 11826,
+   "sha256": "d1d9cb2301839105d3c7b5179069abc93251541727f46a1476a83d555c1e08fe"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/casi/05.md",
+   "size": 10238,
+   "sha256": "dac880f3739bc73b7aa5cf8b2e7b7e19369311b5b9709ccbc86f24af5bc02628"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/casi/06.md",
+   "size": 4081,
+   "sha256": "eda70578d1ec6f1385a2bad6b345117c3e2681e9416eef54372eea441ecbc543"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/casi/07.md",
+   "size": 17015,
+   "sha256": "7cd566e9e7f600620d2a56ad7be1261e02c38222d4bec440435ffa4d2e3ad9cb"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/casi/08.md",
+   "size": 9380,
+   "sha256": "9057b140539b95d2fd8baaeca3a6e7ae2edb4ecc651445cc589f53e974466dc9"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/casi/09.md",
+   "size": 3892,
+   "sha256": "d79ea88c1bda6d25f4c5754e0922ac7da4f68d0d0071abdbaf166b4595e86bff"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/casi/10.md",
+   "size": 2689,
+   "sha256": "7ba53e66f573a2bedf79f2ec79c154a8f57d77f8a00073a295327ca5c249922d"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/casi/11.md",
+   "size": 3490,
+   "sha256": "90f41989ccc94b301e7c14e34f1141958713a547306d8e79b1e2debfda4d8dfd"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/casi/12.md",
+   "size": 2797,
+   "sha256": "fcdbe3053f842863414cee5fc20f8ba11daf3e6e136537465ffaa56c3ad92fcd"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/casi/13.md",
+   "size": 7707,
+   "sha256": "f02bbb6243f8eefef0c8876ddc7430b2044c25afa7b82b53491ce031cb71aa3e"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/casi/14.md",
+   "size": 13878,
+   "sha256": "1c62b975da486eb4c7a482389060d76722382d457a5e8d875bfb263b69c05785"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/casi/15.md",
+   "size": 8903,
+   "sha256": "cf05a6d994880588627560caadf76e53021c64d63c4e06d7bc1ae21f09dc8505"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/casi/16.md",
+   "size": 7522,
+   "sha256": "54c8c737093d8b0f95bd556dea9ee3fb021b18e48f42892ddcac07fa619c9743"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/casi/17.md",
+   "size": 9111,
+   "sha256": "fe4704dcbbe3759083506739538d22e60da3c375c045b872a8e2043a2ad383d8"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/casi/18.md",
+   "size": 4618,
+   "sha256": "c5f1a80a08ec559422b90925b40c585fe5396c604646c7d653a21f2ef8a3d217"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/casi/19.md",
+   "size": 14850,
+   "sha256": "baa22458ca880d952303f949d3f4b42ccd79759e0283848dff0223460d4fd423"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/rlc/03.md",
+   "size": 11473,
+   "sha256": "44a364716f0e3a599301700f6ab09379d08658549d9a2b2b4b84d63e7c901325"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/rlc/04.md",
+   "size": 7198,
+   "sha256": "0d007791ee22cbc3c14b58360d1cb0121ace0270cd57f4f695cfede253246e96"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/rlc/05.md",
+   "size": 9853,
+   "sha256": "0a21bd8f1d3af4134f109b27200af75a4b2cd2fc8346cdc4ffdf17f814ac3e1c"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/rlc/06.md",
+   "size": 5300,
+   "sha256": "a268a4e1aba8d3fe56cf5e73cba775a081ee93a13c68c31cd25d90b9997dfc67"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/rlc/07.md",
+   "size": 8173,
+   "sha256": "3c87ca28c4a5834990cbd939e47fd38bfe09a275f936df83ed61416276e18284"
+  },
+  {
+   "path": "chen-yiwei-perspective/references/standards/rlc/08.md",
+   "size": 11693,
+   "sha256": "1f08a1c109fa572d3c2402cdca8d0f35bd6d0d5b8a8d8dc5f4baded13a6b04d6"
+  },
+  {
+   "path": "chen-yiwei-perspective/scripts/fetch_standards.py",
+   "size": 6496,
+   "sha256": "1c8d9b5288ca66a90e089851851a2a4dbc37c332fc480cb8cdde19f1b6a7d5e5"
+  },
+  {
+   "path": "chen-yiwei-perspective/scripts/sync-standards.sh",
+   "size": 4076,
+   "sha256": "8bf912996ef3668034efa1a514d186a0738872fdef8afc23e9471ad8097ba783"
+  },
+  {
+   "path": "confirmation-address-auditor/SKILL.md",
+   "size": 20248,
+   "sha256": "64a70618dc54e1356f1986450dc2f94b47204e74252f45181b0b5dfce78187a2"
+  },
+  {
+   "path": "confirmation-address-auditor/assets/sample_input.csv",
+   "size": 4298,
+   "sha256": "4cc4fadbe74504d435d25509cb8ba972c26f7b129fbe2dfa7de7f8f3b28628ce"
+  },
+  {
+   "path": "confirmation-address-auditor/assets/sample_attachments/01.png",
+   "size": 74207,
+   "sha256": "768b5ae1d6cfa980a9789bed7e32ef647b359685bbbd8c37768117852ab4e2f6"
+  },
+  {
+   "path": "confirmation-address-auditor/assets/sample_attachments/02.png",
+   "size": 73818,
+   "sha256": "0f903cfc7ddeb136e42388b6f19c276ebea555c79b71325fcc144cc469781c2a"
+  },
+  {
+   "path": "confirmation-address-auditor/assets/sample_attachments/03.png",
+   "size": 66166,
+   "sha256": "d6ae6e4213aa9bc57a7b2922a6c441229348a1c12a836ea05e288a16653eb419"
+  },
+  {
+   "path": "confirmation-address-auditor/assets/sample_attachments/05.png",
+   "size": 72860,
+   "sha256": "e09fd5ea4ca73c53a10f94867c3b4dbcf479de05701bd38d8773e6082402f32d"
+  },
+  {
+   "path": "confirmation-address-auditor/assets/sample_attachments/06.png",
+   "size": 74946,
+   "sha256": "a80770e63f52bfce920d2347c278ba4eedbb8bc4bc63a79271a39edc81e3a9ca"
+  },
+  {
+   "path": "confirmation-address-auditor/assets/sample_attachments/07.png",
+   "size": 76418,
+   "sha256": "63e9a02d3537e88efb127b7204ea6f475d3df1cdf1bd74d7e71327b961120039"
+  },
+  {
+   "path": "confirmation-address-auditor/assets/sample_attachments/07b.png",
+   "size": 76418,
+   "sha256": "63e9a02d3537e88efb127b7204ea6f475d3df1cdf1bd74d7e71327b961120039"
+  },
+  {
+   "path": "confirmation-address-auditor/assets/sample_attachments/08.png",
+   "size": 76526,
+   "sha256": "97457d96822088ec39897d2216b4753b5b1a4b685c29f991e8dffb4129f37b8d"
+  },
+  {
+   "path": "confirmation-address-auditor/assets/sample_attachments/09.png",
+   "size": 75473,
+   "sha256": "8f65255ab281afc34bf5ed1512f57f1fb8e4827d13a86a9f927848308f889156"
+  },
+  {
+   "path": "confirmation-address-auditor/assets/sample_attachments/11.png",
+   "size": 75569,
+   "sha256": "6c98718743da1eebfb950b3ed9c4995c6e3ad55f41d8d167c4ca1f1dd4156363"
+  },
+  {
+   "path": "confirmation-address-auditor/assets/sample_attachments/13.png",
+   "size": 64172,
+   "sha256": "4768bbf67b32abf5d4fb0b8600aa3d4f89bca39d2f16043a6871c25f1f180632"
+  },
+  {
+   "path": "confirmation-address-auditor/assets/sample_attachments/14.png",
+   "size": 75293,
+   "sha256": "642bab900375e7cbbd3403025870fa7d1f5a3bc0cb36609ca56f533d89c11099"
+  },
+  {
+   "path": "confirmation-address-auditor/references/address-rules.md",
+   "size": 7724,
+   "sha256": "8baf8d03a1dbaf0ae1d8c919845f1e833a3326889bee12177bde2291e869f38b"
+  },
+  {
+   "path": "confirmation-address-auditor/references/risk-rules.md",
+   "size": 7789,
+   "sha256": "38c0feb9909041eda8142b13b009ab28f879d00b28b16c48a4ec43b3651d5786"
+  },
+  {
+   "path": "confirmation-address-auditor/references/schema.md",
+   "size": 10619,
+   "sha256": "0de67e8619fa49f1c950a10106f221442dcb5fd3299cd5fb1d52c035dc5d7151"
+  },
+  {
+   "path": "confirmation-address-auditor/references/workpaper-spec.md",
+   "size": 7634,
+   "sha256": "a91429ffbfdb03d163be8f344bf4ee58221380cfef0cd44c0d819adb1c02549c"
+  },
+  {
+   "path": "confirmation-address-auditor/scripts/attachment.py",
+   "size": 6451,
+   "sha256": "6378158e1ff3ebf5a40ca71f32f8c48666519ed8a5099c51d44f43b530878a6d"
+  },
+  {
+   "path": "confirmation-address-auditor/scripts/make_sample.py",
+   "size": 11644,
+   "sha256": "3ff767a720d275733df9deac7ea6b40110a1cb4cd06817c6504f68a0a10d9c0c"
+  },
+  {
+   "path": "confirmation-address-auditor/scripts/matcher.py",
+   "size": 7453,
+   "sha256": "61178e58cfec0df14f2cc5970069245fbd7224be60925ef5aa67ccefdd9a121c"
+  },
+  {
+   "path": "confirmation-address-auditor/scripts/normalizer.py",
+   "size": 22021,
+   "sha256": "7d249430088f27fe89a6b21965a7b7d4b76fbda6eccb95088f073398e6fb41af"
+  },
+  {
+   "path": "confirmation-address-auditor/scripts/reader.py",
+   "size": 13023,
+   "sha256": "901435cdbaff36f51992f63ba2ad39bb3c202d82fee51c01685d3c607b8a17bd"
+  },
+  {
+   "path": "confirmation-address-auditor/scripts/report_builder.py",
+   "size": 39210,
+   "sha256": "66017c89f287f894c1816ac9b8223a421c26bc165c8ad58ae6f2e00f1a577ccc"
+  },
+  {
+   "path": "confirmation-address-auditor/scripts/risk_engine.py",
+   "size": 12132,
+   "sha256": "e0cc0c2c590b6a9a6389b32c9294360a3335e51256ae5a9352ea11ffe483d108"
+  },
+  {
+   "path": "confirmation-address-auditor/scripts/run.py",
+   "size": 7762,
+   "sha256": "42285a2df919bd98362b41bf4f2c73498c90b3ef856ef2d9fe15d79751287828"
+  },
+  {
+   "path": "construction-inprogress-anomaly/SKILL.md",
+   "size": 10953,
+   "sha256": "90147609859bd7cf0e8b9acf3dcb439eeaff24dd70180e03932f112339710c9a"
+  },
+  {
+   "path": "construction-inprogress-anomaly/references/rules.md",
+   "size": 7493,
+   "sha256": "b3dee6189926fc03506342e7fa9f1b25b6be713db3e366da34987fd31b6b808e"
+  },
+  {
+   "path": "construction-inprogress-anomaly/scripts/analyze.py",
+   "size": 20446,
+   "sha256": "7b8eb632d0228a21fbd1052276d5a35a943cd0999093747882112423ec602c50"
+  },
+  {
+   "path": "cost-calculation/.gitignore",
+   "size": 30,
+   "sha256": "4083cd9fa685f22b14a3e154c9b316e7b5b6ed549933cccead9c872d9556bbc3"
+  },
+  {
+   "path": "cost-calculation/config.json",
+   "size": 764,
+   "sha256": "aef23222e144281d516fce2acff99f3ddce9f61b088dab83b3b207e5403219c6"
+  },
+  {
+   "path": "cost-calculation/requirements.txt",
+   "size": 111,
+   "sha256": "d818feba8e2d9fb19a36d865362fddf606c02e3037d14dc846753b5365ac9cfd"
+  },
+  {
+   "path": "cost-calculation/SKILL.md",
+   "size": 36326,
+   "sha256": "d172ea82b281844ac5dd17780cc85c2aa657eb3f8a9f0100d21e1e69cb5245d1"
+  },
+  {
+   "path": "cost-calculation/references/analysis_guide.md",
+   "size": 8269,
+   "sha256": "ea48685c69ad5fcc0d3418ad92e0362293340df9dc0673ce19f56a9b1724eb53"
+  },
+  {
+   "path": "cost-calculation/references/examples.md",
+   "size": 3337,
+   "sha256": "a07010b1cdb3de6b7d4ec4d829f53012f4ff46c536d6db17927811eb089e37e9"
+  },
+  {
+   "path": "cost-calculation/references/field_reference.md",
+   "size": 4945,
+   "sha256": "4a88f735fe67dcba448579f7a5445d44e868ea6143a885ecd98716785c750a20"
+  },
+  {
+   "path": "cost-calculation/references/log_interpretation.md",
+   "size": 5126,
+   "sha256": "4cbde007adddb0639182d1bf100b2e7397861cab08d7202ddbff0d574e36159b"
+  },
+  {
+   "path": "cost-calculation/references/methodology.md",
+   "size": 3722,
+   "sha256": "5c22f201c15a5206db658948dd5f8219d5b1adc636de8b9be3bfeb1bc9f08e73"
+  },
+  {
+   "path": "cost-calculation/references/Tech_reportV3.5.md",
+   "size": 83134,
+   "sha256": "d4989b5156b91787185c3466cef3708a49664da9232a79287774ad9c79c325d0"
+  },
+  {
+   "path": "cost-calculation/references/troubleshooting.md",
+   "size": 5173,
+   "sha256": "e511f08290cd7a39ea80da7acf34ed9204c6b52bf92368ebc9f34e2df0e2f529"
+  },
+  {
+   "path": "cost-calculation/scripts/check_env.py",
+   "size": 4911,
+   "sha256": "c722428b96b9227c1c0f3c849e9cfac80ed9e53d06f17d3076f1f31acd0cddd7"
+  },
+  {
+   "path": "cost-calculation/scripts/run_all.py",
+   "size": 18305,
+   "sha256": "1736cf6ac7500ee932c224d7f79bdc305342feb11b4025e675494d77e3d192bd"
+  },
+  {
+   "path": "cost-calculation/scripts/__init__.py",
+   "size": 59,
+   "sha256": "cec69330cfe59babe6f061416bd00c62f46190b92bdc612a8606311444771c87"
+  },
+  {
+   "path": "cost-calculation/scripts/cost_calculation/field_utils.py",
+   "size": 14717,
+   "sha256": "9417b3398f756ac990283398e02e387687516916beb7f856f9e79103584801e7"
+  },
+  {
+   "path": "cost-calculation/scripts/cost_calculation/forward_solve.py",
+   "size": 12508,
+   "sha256": "15c6d068e10d4e04e9ab3559c95574029300a5339c99f2a9ebb4958b47d8dff7"
+  },
+  {
+   "path": "cost-calculation/scripts/cost_calculation/logic.py",
+   "size": 133031,
+   "sha256": "97fabed2efcb5d7fff2ddfe8e4b075073e82874c662df8a8b1e4053f9735f5f2"
+  },
+  {
+   "path": "cost-calculation/scripts/cost_calculation/pipeline.py",
+   "size": 31403,
+   "sha256": "8b9386916d57e760ec568c805635891b7e69d2bbf26ad99c27b52d6b06a098dc"
+  },
+  {
+   "path": "cost-calculation/scripts/cost_calculation/pipeline_cli.py",
+   "size": 34715,
+   "sha256": "95b29090ff453245033c8a201d2c68d66dff91fe546bb68c3108fe7fa56351b0"
+  },
+  {
+   "path": "cost-calculation/scripts/cost_calculation/restore_cli.py",
+   "size": 61015,
+   "sha256": "872f34e07c41d97b344fd95435e0335311197d48b3a05b8feca17a619dda42d2"
+  },
+  {
+   "path": "cost-calculation/scripts/cost_calculation/topology.py",
+   "size": 3312,
+   "sha256": "cfebb9a3aca0929f89c4fbdaec53c6e2c5f6d0b961c2fbb75620ca6719db2a7f"
+  },
+  {
+   "path": "cost-calculation/scripts/cost_fluctuation/main.py",
+   "size": 15334,
+   "sha256": "d54ccb1bb4e6f6a95491b9f44a61d36f05b32622274182ddac3052b9bdb7d2f2"
+  },
+  {
+   "path": "docx/LICENSE.txt",
+   "size": 11357,
+   "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+  },
+  {
+   "path": "docx/SKILL.md",
+   "size": 7488,
+   "sha256": "895d5aa6c4cd98e4aed4c995d846f056f3549086e79bcd6617afea6014f82288"
+  },
+  {
+   "path": "docx/scripts/accept_changes.py",
+   "size": 4051,
+   "sha256": "0c991d2bc7304a1248e9f3bf9b1498f0b6e76641fc457e7cbd73c99b4eef3a74"
+  },
+  {
+   "path": "docx/scripts/comment.py",
+   "size": 14054,
+   "sha256": "37d116e5f56bb142b208c6c6a4bbcf960495abf470ddb7c6675ccfac864ba3d7"
+  },
+  {
+   "path": "docx/scripts/merge_runs.py",
+   "size": 9398,
+   "sha256": "3ab367fd7fba4647943d0aa5e65203b15458551410f5ffc821d902616a4b9f40"
+  },
+  {
+   "path": "docx/scripts/__init__.py",
+   "size": 1,
+   "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+   "path": "docx/scripts/office/soffice.py",
+   "size": 9100,
+   "sha256": "bcfa227707681ffbecc0f0af5c4e7155407b3baaf5cec5cdd41387c97cdd40c7"
+  },
+  {
+   "path": "docx/scripts/office/validate.py",
+   "size": 7808,
+   "sha256": "8c10ec61d8e880877515019e1fe8fab9a1f590c9e50ed0631418e960aca1e313"
+  },
+  {
+   "path": "docx/scripts/office/helpers/pptx_chart.py",
+   "size": 9938,
+   "sha256": "aed734e9a6c743ae712fc228c868bf0f6abcfb6a53549eefb19081b15d240fda"
+  },
+  {
+   "path": "docx/scripts/office/helpers/pptx_slide.py",
+   "size": 3352,
+   "sha256": "06fe06953bf038826b85ecc142f4dc9299a37fa0c4e4dd9b00b10486df33524d"
+  },
+  {
+   "path": "docx/scripts/office/helpers/pptx_theme.py",
+   "size": 3510,
+   "sha256": "ebb54c56e9c13807f5f98f0cae22d47cdd0162da8525eaa664e3f2c8c8d6bb03"
+  },
+  {
+   "path": "docx/scripts/office/helpers/__init__.py",
+   "size": 4042,
+   "sha256": "5c456ffc522900399b5f9402f92d66aaf2d9f87655d236c69f60bf07f4fd7c9b"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+   "size": 1963,
+   "sha256": "9e0b7209fc69ab11987900404540969976000c5ebe4d4f58c43dc3842886bf3a"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+   "size": 2515,
+   "sha256": "451958454e8588dfc7cd945981ada142ca06ff3307937f5700df059c2b307fa8"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+   "size": 2856,
+   "sha256": "6de111e11403f7cd49027400755bae0ea1cabef2815f09bd40a24f0017613b24"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+   "size": 1344,
+   "sha256": "f565adfef5a502044abc3a9153e157edc25af78304d335994afb958874b15e26"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+   "size": 74984,
+   "sha256": "41b93bd8857cc68b1e43be2806a872d736a9bdd6566900062d8fdb57d7bbb354"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+   "size": 6956,
+   "sha256": "3fd0586f2637b98bb9886f0e0b67d89e1cc987c2d158cc7deb5f5b9890ced412"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+   "size": 51302,
+   "sha256": "29b254ee0d10414a8504b5a08149c7baec35a60d5ff607d6b3f492aa36815f40"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+   "size": 624,
+   "sha256": "5cb76dabd8b97d1e9308a1700b90c20139be4d50792d21a7f09789f5cccd6026"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+   "size": 152039,
+   "sha256": "5375417f0f5394b8dd1a7035b9679151f19a6b65df309dec10cfb4a420cb00e9"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+   "size": 1231,
+   "sha256": "5d389d42befbebd91945d620242347caecd3367f9a3a7cf8d97949507ae1f53c"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+   "size": 8862,
+   "sha256": "b4532b6d258832953fbb3ee4c711f4fe25d3faf46a10644b2505f17010d01e88"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+   "size": 14795,
+   "sha256": "bdad416b096b61d37b71603b2c949484f9070c830bdaeba93bf35e15c8900614"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+   "size": 83612,
+   "sha256": "d173c3e5d61e42e2e3a97226c632fd2ab7cc481fc4e492365b87024ab546daff"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+   "size": 1269,
+   "sha256": "3c6709101c6aaa82888df5d8795c33f9e857196790eb320d9194e64be2b6bdd8"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+   "size": 7328,
+   "sha256": "0b364451dc36a48dd6dae0f3b6ada05fd9b71e5208211f8ee5537d7e51a587e2"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+   "size": 6382,
+   "sha256": "e2abacbb9a55ce1365f8961bc1b1395bbc811e512b111000d8c333f98458dece"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+   "size": 1248,
+   "sha256": "0ef4bb354ff44b923564c4ddbdda5987919d220225129ec94614a618ceafc281"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+   "size": 880,
+   "sha256": "0d103b99a4a8652f8871552a69d42d2a3760ac6a5e3ef02d979c4273257ff6a4"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+   "size": 2608,
+   "sha256": "9c085407751b9061c1f996f6c39ce58451be22a8d334f09175f0e89e42736285"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+   "size": 3507,
+   "sha256": "bc92e36ccd233722d4c5869bec71ddc7b12e2df56059942cce5a39065cc9c368"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+   "size": 7507,
+   "sha256": "7b5b7413e2c895b1e148e82e292a117d53c7ec65b0696c992edca57b61b4a74b"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+   "size": 23313,
+   "sha256": "3213ef1631606250f5010b42cad7ef716f7c59426367798e33c374c0ec391d3a"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+   "size": 1367,
+   "sha256": "12264f3c03d738311cd9237d212f1c07479e70f0cbe1ae725d29b36539aef637"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+   "size": 242277,
+   "sha256": "beffeed56945c22a77440122c8bdc426f3fcbe7f3b12ea0976c770d1f8d54578"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+   "size": 26148,
+   "sha256": "f5ee623b08b6a66935e5aced2f5d8ad0fc71bf9e8e833cd490150c0fa94b8763"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+   "size": 25279,
+   "sha256": "585bedc1313b40888dcc544cb74cd939a105ee674f3b1d3aa1cc6d34f70ff155"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+   "size": 535,
+   "sha256": "133c9f64a5c5d573b78d0a474122b22506d8eadb5e063f67cdbbb8fa2f161d0e"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+   "size": 5712,
+   "sha256": "6bdeb169c3717eb01108853bd9fc5a3750fb1fa5b82abbdd854d49855a40f519"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+   "size": 4010,
+   "sha256": "475dcae1e7d1ea46232db6f8481040c15e53a52a3c256831d3df204212b0e831"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+   "size": 171367,
+   "sha256": "c2dd9f61f892deae6acd8d20771ea79b12018af25f3bf8d06639c8542d218cfd"
+  },
+  {
+   "path": "docx/scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+   "size": 4646,
+   "sha256": "a539aa2fb154fa50e0f5cc97e6ad7cbc66f8ec3e3746f61ec6a8b0d5d15ecdf2"
+  },
+  {
+   "path": "docx/scripts/office/schemas/mce/mc.xsd",
+   "size": 3127,
+   "sha256": "3a37e461ecf5a8670fdec34029703401f8728ab9c96ec1739a6ae58d55212413"
+  },
+  {
+   "path": "docx/scripts/office/schemas/microsoft/wml-2010.xsd",
+   "size": 26549,
+   "sha256": "568b26ee156cb9549aa439ca2158965f77b7c1602b7e0316f40ac6cf586e35f2"
+  },
+  {
+   "path": "docx/scripts/office/schemas/microsoft/wml-2012.xsd",
+   "size": 3745,
+   "sha256": "0fa75578a000439a7988ba0c59fdc69f774bbd416cbacc14d07125b3f686cb74"
+  },
+  {
+   "path": "docx/scripts/office/schemas/microsoft/wml-2018.xsd",
+   "size": 901,
+   "sha256": "be0ff793a22dd31384650c3a4da14c2fa8062751c2e97b0e5ee852bda13c60ad"
+  },
+  {
+   "path": "docx/scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+   "size": 1778,
+   "sha256": "fddc2b880cabb9005aebbc7e783e53c19fec1c03df7d0e2f2076a33a0fdfd081"
+  },
+  {
+   "path": "docx/scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+   "size": 1002,
+   "sha256": "127ca209fa73d7cb708449cb355c871867948a96e4a74f7bf5811ef62d17991d"
+  },
+  {
+   "path": "docx/scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+   "size": 600,
+   "sha256": "842e7163409c8d74f4d7088a8bc99500d80bc75332681a0980055b08f374a604"
+  },
+  {
+   "path": "docx/scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+   "size": 745,
+   "sha256": "16f6f8072249f431370723c2cd8974672e0d9c897e00e97dd918079df934871b"
+  },
+  {
+   "path": "docx/scripts/office/validators/base.py",
+   "size": 34369,
+   "sha256": "6129ec6a4fc0a4aa78af1434f9baa73994cc24d3261afda4e680e00f215cbf3b"
+  },
+  {
+   "path": "docx/scripts/office/validators/docx.py",
+   "size": 19745,
+   "sha256": "7b0f1a23c9cd9ff07187d9d7d359f62317f94a5e389d63fd19766e1688a195a2"
+  },
+  {
+   "path": "docx/scripts/office/validators/pptx.py",
+   "size": 21058,
+   "sha256": "3a100ec5f00ae183bca67f4aaa8e3e902caee60254e141b8120f32c53d85cee7"
+  },
+  {
+   "path": "docx/scripts/office/validators/redlining.py",
+   "size": 18983,
+   "sha256": "f9c4455adc32b3890d5203d6c25d868d98d7e970bbad76b686f502950737599a"
+  },
+  {
+   "path": "docx/scripts/office/validators/__init__.py",
+   "size": 336,
+   "sha256": "83e0f035c5abea238d3f2c3968afbd511ed022b527b7c9cb60a9434cc34ff987"
+  },
+  {
+   "path": "docx/scripts/templates/comments.xml",
+   "size": 2603,
+   "sha256": "a08ba83ee8790ac9e3dc61921f4988f19edd7e06ac09d6f1897a877c1581818d"
+  },
+  {
+   "path": "docx/scripts/templates/commentsExtended.xml",
+   "size": 2611,
+   "sha256": "544eeecfeceed4b468fff163cd9c366d33641c8b8ab691ce002576197846afe8"
+  },
+  {
+   "path": "docx/scripts/templates/commentsExtensible.xml",
+   "size": 2707,
+   "sha256": "bad10b3283e6ad6e7ef6d1ca5169683721ed690ee331282c65df04017e080631"
+  },
+  {
+   "path": "docx/scripts/templates/commentsIds.xml",
+   "size": 2619,
+   "sha256": "db20f9616e004ec42ef736e80c2384e45db0f8d1194d31dc8b37c7d6ecdd6420"
+  },
+  {
+   "path": "docx/scripts/templates/people.xml",
+   "size": 115,
+   "sha256": "056f63aa1197fd8c9dda980c9f1b9ff016fd5fa4a462df8aec5f384f39d23e37"
+  },
+  {
+   "path": "excel-match-audit/SKILL.md",
+   "size": 11151,
+   "sha256": "3094ea4b85dc6f5a229f33d2a64b6b8603fbffa695ac9a881eac9eb8220eae81"
+  },
+  {
+   "path": "excel-match-audit/references/output-contract.md",
+   "size": 3423,
+   "sha256": "72d30ebad11ca30c80f8d35c77d03c3ad0f0d1c95afbdaf80cf241716d09751d"
+  },
+  {
+   "path": "excel-match-audit/references/rule-design.md",
+   "size": 5504,
+   "sha256": "c943a4b12629372d1478de696623d72d58e413ebfcc1b62f7142d294b05e725a"
+  },
+  {
+   "path": "excel-match-audit/scripts/deliverables_core.py",
+   "size": 16143,
+   "sha256": "f7c2b0c5311f6e088b2717b62fa5ae720abc59a68d7f6bb1bd328dcdb69070b0"
+  },
+  {
+   "path": "excel-match-audit/scripts/match_core.py",
+   "size": 22511,
+   "sha256": "ea717779f39f056e3c8278a022e6277999639b4391b1b8a01d5a2740cb90be5e"
+  },
+  {
+   "path": "excel-match-audit/scripts/profile_core.py",
+   "size": 13793,
+   "sha256": "10e1a1f1df194e57d68b3d9e0cadb3506a6c7fe9080f4b640c2c29004ec45c3d"
+  },
+  {
+   "path": "excel-match-audit/scripts/profile_excel.py",
+   "size": 1710,
+   "sha256": "d84b359236104d592c0ae69c2be2314a79322b6001e864ce405da9ad3d663292"
+  },
+  {
+   "path": "excel-match-audit/scripts/run_match_audit.py",
+   "size": 7130,
+   "sha256": "83e881b0b0b3dd261541d17f76708f05b38590d93fdc780bf9c2d812229b92f8"
+  },
+  {
+   "path": "excel-match-audit/scripts/validate_deliverables.py",
+   "size": 1197,
+   "sha256": "ed442d0605463abbe313ee6f21d1b767bfe35766643b09a880f3825547751846"
+  },
+  {
+   "path": "excel-match-audit/templates/match-rules.json",
+   "size": 1281,
+   "sha256": "a613a183134191b3f902b279c507607acbd1c9d19a2fff1a8da509e9b893abd0"
+  },
+  {
+   "path": "expense-reimbursement-review/.gitignore",
+   "size": 29,
+   "sha256": "fd3b61e525ea9742fb3a9d4c6f05fca31e5e13249273027c3a6bdeae18ca64c6"
+  },
+  {
+   "path": "expense-reimbursement-review/LICENSE",
+   "size": 1268,
+   "sha256": "c90a1c54022d18450d82f860d99dd05f90b670d4ba3821e25d21ffdbf21b6514"
+  },
+  {
+   "path": "expense-reimbursement-review/README.md",
+   "size": 4543,
+   "sha256": "26da14adbbcc36b1ccbf298e4be9fb0c82972306f816064c8feb6fdbd34ae2af"
+  },
+  {
+   "path": "expense-reimbursement-review/SKILL.md",
+   "size": 10176,
+   "sha256": "775a614fe0d6a47fa483b1adbb61afc9b4b9097fb2699381ef8516777d19fe53"
+  },
+  {
+   "path": "expense-reimbursement-review/examples/demo_bar.png",
+   "size": 116690,
+   "sha256": "31eb1d3c83a1c5c14d8507b7291a0a3a77fe9ef991f2b21e7d98672b2fd47845"
+  },
+  {
+   "path": "expense-reimbursement-review/examples/demo_line.png",
+   "size": 166230,
+   "sha256": "f229f478a02d5d296c438c74263d3856e4cdd2c2c8b9f9645d0a08943d4b836f"
+  },
+  {
+   "path": "expense-reimbursement-review/examples/demo_scatter.png",
+   "size": 178019,
+   "sha256": "e70116463af43352816a33b1c0a308a6bcd2fde9814c7fe79a0590a186b07a39"
+  },
+  {
+   "path": "expense-reimbursement-review/examples/make_sample.py",
+   "size": 4958,
+   "sha256": "3f798d52aa75856495e6008d02aa2125a9d5394086867e41a00ffbfe327e6571"
+  },
+  {
+   "path": "expense-reimbursement-review/examples/messy_sample.xlsx",
+   "size": 7105,
+   "sha256": "7476054282aba253297850aff24bd81dcddbbd0e94b611a91cb98d31230472c6"
+  },
+  {
+   "path": "expense-reimbursement-review/references/modeling.md",
+   "size": 6008,
+   "sha256": "ad6bb9bc7c058ae7117d60601b9a3871719a13256b12ed1d01127b611d84af9a"
+  },
+  {
+   "path": "expense-reimbursement-review/references/plotting.md",
+   "size": 4167,
+   "sha256": "c1ca563346188cf4870405a81e43a8ed453f0ee31c97b27c71465f8379f0d73a"
+  },
+  {
+   "path": "expense-reimbursement-review/scripts/audit_excel.py",
+   "size": 39229,
+   "sha256": "b4ee3b542bcd89d5a1d81ef940076eae5ff210c01276e295327fa544fc6754bd"
+  },
+  {
+   "path": "expense-reimbursement-review/scripts/model_skeleton.py",
+   "size": 17730,
+   "sha256": "fb64a0fab530b0b5e6a311d39fab553a44d9f4073bacb25b98b69a102b76856d"
+  },
+  {
+   "path": "expense-reimbursement-review/scripts/plot_demo.py",
+   "size": 4325,
+   "sha256": "6cad34d5fa8adad4a57161799511436ddadd1ee33d8e7fd05b22780e0d4921a3"
+  },
+  {
+   "path": "expense-reimbursement-review/scripts/plot_theme.py",
+   "size": 6341,
+   "sha256": "0de1763db3a03c6969e234e3528a348303765912508f0d46b6223d80811c4474"
+  },
+  {
+   "path": "expense-reimbursement-review/scripts/rules_template.json",
+   "size": 1892,
+   "sha256": "d7b4b1a582137cff65f9f76aec2354b418141f904c2ff0118f5e418f2f3eed8d"
+  },
+  {
+   "path": "expense-reimbursement-review/scripts/selftest.py",
+   "size": 5817,
+   "sha256": "2776c8d5cf239a79590ffaefde7fba4b77f4a751ffa3a381032a59ad54d61a95"
+  },
+  {
+   "path": "expense-reimbursement-review/tests/audit_sample_output.md",
+   "size": 3736,
+   "sha256": "b37c67a22158bb862137478fbcc6621c06dd1e5472cb34a75f7bedbd1eea5ca5"
+  },
+  {
+   "path": "expense-reimbursement-review/tests/clean_test.csv",
+   "size": 232,
+   "sha256": "400e9b868369c45ac81758be197cb9d43da34ad9356e1b518f9cffaf5e11c9fb"
+  },
+  {
+   "path": "expense-reimbursement-review/tests/clean_test_output.md",
+   "size": 1083,
+   "sha256": "26e641cff61e3cc46b78dfa68fac460917934e8f8e9e4f05777d4b64ff0ab543"
+  },
+  {
+   "path": "financial-due-diligence-checklist/SKILL.md",
+   "size": 23691,
+   "sha256": "418d004057bb7c247f43b58dbf07cb0687a27c702818ed13ad8d3e41b7d42dca"
+  },
+  {
+   "path": "gross-margin-attribution/SKILL.md",
+   "size": 12872,
+   "sha256": "7e0e6c6db187c095f4004e6ae733ee435775ffa778881a8331db6a7b43cc7945"
+  },
+  {
+   "path": "gross-margin-attribution/assets/app.js",
+   "size": 95226,
+   "sha256": "a59ce0412812e026010945112e3ca271df8bede6a61e0fbfa1a126414bd46c3a"
+  },
+  {
+   "path": "gross-margin-attribution/assets/core.js",
+   "size": 13994,
+   "sha256": "40ecc040af83a2cdea0454b82ca0274a3c2e5176e4b10e15de58e8db1ac228f4"
+  },
+  {
+   "path": "gross-margin-attribution/assets/index.html",
+   "size": 8787,
+   "sha256": "f62ed755aefbf140c1bab71ab02a442a629bcfdf0122898dab13e34c97c55ae6"
+  },
+  {
+   "path": "gross-margin-attribution/assets/styles.css",
+   "size": 55524,
+   "sha256": "d2c98f51d995d157063ea3ad902b082ebadc4655a4314dda6471058fb287afa1"
+  },
+  {
+   "path": "gross-margin-attribution/examples/case1.mapping.json",
+   "size": 996,
+   "sha256": "ce073f17a5157c9a3f4fadc2a4fc304bbd4be210b0008c126632fb7fd51d7422"
+  },
+  {
+   "path": "gross-margin-attribution/examples/case1.report.md",
+   "size": 5313,
+   "sha256": "fe3673636f3d75bdfbc83c10aba81fae68c3b5e8b6d33baa8f541bc515395cac"
+  },
+  {
+   "path": "gross-margin-attribution/examples/case1.schema.json",
+   "size": 26019,
+   "sha256": "94b60badf8673276a71862cac835871b8ac1fbac6535ca682dea73d93e15a384"
+  },
+  {
+   "path": "gross-margin-attribution/references/concepts.md",
+   "size": 4787,
+   "sha256": "846c8763b49357b17e009a6348bab4a0f038e85c4d981a10fc9771617ed32c40"
+  },
+  {
+   "path": "gross-margin-attribution/references/mapping.md",
+   "size": 8627,
+   "sha256": "bd5530d250f8b4324988a1a3670fe4c5185dfd62bd4b68bc04280f97feeff4eb"
+  },
+  {
+   "path": "gross-margin-attribution/references/overview.md",
+   "size": 3012,
+   "sha256": "965a29ab3457d71779e74cd8c0907cab2b1b36c954ac46e716409ef29adb6925"
+  },
+  {
+   "path": "gross-margin-attribution/references/report.md",
+   "size": 5657,
+   "sha256": "e828fb7b59c54adab26c24d50cd5f48cf07d03ec602073f52ee1c0a5206cb8f3"
+  },
+  {
+   "path": "gross-margin-attribution/scripts/analyze.js",
+   "size": 8705,
+   "sha256": "ca924e674531dd3605f752510ce37679aecc6572b3caed303aa3b2b260a5b6d6"
+  },
+  {
+   "path": "gross-margin-attribution/scripts/build.py",
+   "size": 2436,
+   "sha256": "c21b24d3cb8de602961770d3dd1660fde94027655744cf5b01b8debb23cfa831"
+  },
+  {
+   "path": "gross-margin-attribution/scripts/inspect_schema.py",
+   "size": 28437,
+   "sha256": "0c5bd7ad6a410b13712f8f45f7080595933260db01b0abf4ad64f6d938538afa"
+  },
+  {
+   "path": "gross-margin-attribution/scripts/prepare.py",
+   "size": 28820,
+   "sha256": "82acbaaf40900f9ffb73662ef461053819bc15b9f1838b078ea24b8884717601"
+  },
+  {
+   "path": "gross-margin-attribution/scripts/run.py",
+   "size": 2403,
+   "sha256": "4c348d30a709f0e5b8a92e8743150f5b6aa786ef95ee758c011ff58136998592"
+  },
+  {
+   "path": "inventory-valuation-wavg/SKILL.md",
+   "size": 3602,
+   "sha256": "f919b959363af043dec95dece2ad3a1b1422a13642a24a07907eec8d711f5446"
+  },
+  {
+   "path": "inventory-valuation-wavg/scripts/generate_pricing_test.py",
+   "size": 18018,
+   "sha256": "a511c39f3aca6d4d9c52d3259252c27bb6e04ad8603a8cd31a079cd3500900c6"
+  },
+  {
+   "path": "management-suggestion-letter/SKILL.md",
+   "size": 14437,
+   "sha256": "2084deb2ccdad1b62e46ccece3e516ebf6c89d2ab769df43ff974ecd74918ec7"
+  },
+  {
+   "path": "officecli-docx/SKILL.md",
+   "size": 43761,
+   "sha256": "c8f04f2c43e90acbcef0069403908b95cc1ace95261615cde64845db686b7180"
+  },
+  {
+   "path": "officecli-xlsx/SKILL.md",
+   "size": 35999,
+   "sha256": "2acfca80cb4d88f15e091b8fb0f22e40699526fa08c9d67767a044b4ce2eeb42"
+  },
+  {
+   "path": "pdf/FORMS.md",
+   "size": 11857,
+   "sha256": "d5df5757e23634cd8a1a37e092af6c3b3b63afb3fd3ce86337fce9017cc3ee9f"
+  },
+  {
+   "path": "pdf/LICENSE.txt",
+   "size": 11357,
+   "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+  },
+  {
+   "path": "pdf/REFERENCE.md",
+   "size": 16724,
+   "sha256": "07af9a8f59e77e88fe9b238a403348244f38a4771c54911c412716d8f88f0ea9"
+  },
+  {
+   "path": "pdf/SKILL.md",
+   "size": 8058,
+   "sha256": "d1c7caf5f35eb7d37877dd7fc33a095037be2b34fb5d2f7f4d43bde3165bb4ee"
+  },
+  {
+   "path": "pdf/scripts/check_bounding_boxes.py",
+   "size": 2774,
+   "sha256": "0ced522402dd7b3c82a0be9518cf4e485fa9cc0467d7beab6ddb04cb36fcc3e1"
+  },
+  {
+   "path": "pdf/scripts/check_fillable_fields.py",
+   "size": 268,
+   "sha256": "1fe10b9980a5493c9bbec8c20630c603eaa475b45403751c08f26738736647b8"
+  },
+  {
+   "path": "pdf/scripts/convert_pdf_to_images.py",
+   "size": 1008,
+   "sha256": "7f58e292a67e18a8ff000d30bad2469389546731f7e8a698cc1d0aed001ea15d"
+  },
+  {
+   "path": "pdf/scripts/create_validation_image.py",
+   "size": 1258,
+   "sha256": "8fa9fd7962c9f940045b81cf6b991e7c1057c1838e3f9cc6d305007a222ffebf"
+  },
+  {
+   "path": "pdf/scripts/extract_form_field_info.py",
+   "size": 4300,
+   "sha256": "bb235b36f497bbb1c7c6821cecf527bbba7213520de11219da99f7b13a38c109"
+  },
+  {
+   "path": "pdf/scripts/extract_form_structure.py",
+   "size": 3945,
+   "sha256": "6814e3fe8f78c2b16d766c132b5a727ff7a31b71d76a7d46bd6e40fe50bc97c5"
+  },
+  {
+   "path": "pdf/scripts/fill_fillable_fields.py",
+   "size": 3819,
+   "sha256": "d140872c2e92e41b1e05370ae8d270c5b7f5ebdf55d9905f03bc974a9c708ff5"
+  },
+  {
+   "path": "pdf/scripts/fill_pdf_form_with_annotations.py",
+   "size": 3235,
+   "sha256": "8a56e063a49ed53c0b0e1d312ecf8023af76816ed139486ec3b539873de202fd"
+  },
+  {
+   "path": "rd-expense-diagnosis/LICENSE",
+   "size": 815,
+   "sha256": "2a6fdcb62007bc75dec3ab47ea556d778a3af25b51201e82d701cbc3825b0bca"
+  },
+  {
+   "path": "rd-expense-diagnosis/README.md",
+   "size": 16791,
+   "sha256": "eb4be60a7346620de48aa01357bc52891c2d5324337f67b2ecb5574d0f5cad58"
+  },
+  {
+   "path": "rd-expense-diagnosis/requirements.txt",
+   "size": 52,
+   "sha256": "d05e6bdfc654072131d1bc5b64ec86f560d22800d749e6a31a40e715ff744c50"
+  },
+  {
+   "path": "rd-expense-diagnosis/SKILL.md",
+   "size": 20058,
+   "sha256": "5f298176780c265c14fe4b02c7b204a3a871c6b75cc122f8bcdc2a76c57ce06d"
+  },
+  {
+   "path": "rd-expense-diagnosis/test-prompts.json",
+   "size": 3800,
+   "sha256": "7f50b1a0687c79b07ca53a798048d03b5799b878cbfd81e30ede6f96375c6442"
+  },
+  {
+   "path": "rd-expense-diagnosis/agents/openai.yaml",
+   "size": 425,
+   "sha256": "9e3abfdf8bbaed7759855eab930d9f0387c0ae6f90873e0781ccc26099ec53c1"
+  },
+  {
+   "path": "rd-expense-diagnosis/assets/report-template.md",
+   "size": 3057,
+   "sha256": "f2529f3c8f346296a078c364eaae2ddb1345bb0b2daa1d5059d0747fa03326f2"
+  },
+  {
+   "path": "rd-expense-diagnosis/assets/showcase.png",
+   "size": 70405,
+   "sha256": "97e6cc79e2c44243fbdd6d50bcfb8380e540ab006d26b73a101e774f7f90d173"
+  },
+  {
+   "path": "rd-expense-diagnosis/assets/showcase.svg",
+   "size": 2622,
+   "sha256": "e574cc946685ba6853222277f1e904e7d547ff371edecedd39bc72fc9190dfb6"
+  },
+  {
+   "path": "rd-expense-diagnosis/examples/demo-formal-report.md",
+   "size": 28056,
+   "sha256": "166d4102f0a8cf2289f9523ab74e2fe3634a5714fbe3b8457afcf04d198e25e2"
+  },
+  {
+   "path": "rd-expense-diagnosis/examples/demo-high-tech-input.json",
+   "size": 2094,
+   "sha256": "0451741ab2b6168971d812fa599c7d9432204c14c46317af703ed7c5fddc15c1"
+  },
+  {
+   "path": "rd-expense-diagnosis/examples/demo-report.md",
+   "size": 2328,
+   "sha256": "a5f91755560b104f8a5d5514f97e9c3a0a8ceb84c0e11f0516bb902c8e940c99"
+  },
+  {
+   "path": "rd-expense-diagnosis/examples/demo-timesheet.xlsx",
+   "size": 5030,
+   "sha256": "a8536a56beec32cb83c8f32c2415dfcf17a4c1f1e42ee1ee98e1c7e5195e5e2d"
+  },
+  {
+   "path": "rd-expense-diagnosis/examples/demo-rd/2025/2025σ╣┤1µ£êτáöσÅæµÿÄτ╗å.xlsx",
+   "size": 5022,
+   "sha256": "b46050a65e6251b1a28e6c229c1baa7877eb74a8bc79a715e055738e3ea30bf1"
+  },
+  {
+   "path": "rd-expense-diagnosis/examples/demo-rd/2025/2025σ╣┤2µ£êτáöσÅæµÿÄτ╗å.xlsx",
+   "size": 5020,
+   "sha256": "4d7150c03438d1714e86727a9d1d2e048a447aa33d4142d0b2b123b814a051c9"
+  },
+  {
+   "path": "rd-expense-diagnosis/examples/demo-rd/2025/2025σ╣┤3µ£êτáöσÅæµÿÄτ╗å.xlsx",
+   "size": 5023,
+   "sha256": "ac0575b26485d61a1b01b9b7a32f961b508f91e1e3013e695b26144285175a6c"
+  },
+  {
+   "path": "rd-expense-diagnosis/references/9hao-zhiyin.md",
+   "size": 11716,
+   "sha256": "78547d20995a6d0b9bfa20456e1609700516f4de7dbbf14179167d3dea85b737"
+  },
+  {
+   "path": "rd-expense-diagnosis/references/assessment-framework.md",
+   "size": 5596,
+   "sha256": "c6e0d3e7bf4d162cf24ff1568e9c5c306ffb4c499361a501a59b2d5fb181dcdd"
+  },
+  {
+   "path": "rd-expense-diagnosis/references/case-library.md",
+   "size": 3528,
+   "sha256": "bd38a509abb9eede394d1a1b25fab8f2aeea9d483bc54c241db587d445bdd3c9"
+  },
+  {
+   "path": "rd-expense-diagnosis/references/data-checklist.md",
+   "size": 4364,
+   "sha256": "3a548395851dd7a614347658672cf75e70a3b317188897bd8d16589718d4893a"
+  },
+  {
+   "path": "rd-expense-diagnosis/references/defect-signals.md",
+   "size": 25941,
+   "sha256": "f08c9c1149e4e2e693b1e4e7cac0ad9521a0459936b5debd800c1893e4b3b15e"
+  },
+  {
+   "path": "rd-expense-diagnosis/references/defect-to-procedures.md",
+   "size": 9941,
+   "sha256": "fa5086ad32cabe6948e3abdc4ed8f9cf1844ac21b7d5a90c236f6b2afa555350"
+  },
+  {
+   "path": "rd-expense-diagnosis/references/high-tech-enterprise-recognition.md",
+   "size": 15623,
+   "sha256": "62a33688fc52fd6a91ca6922396b31be7c25db9cea1136fa911849b4358d0fae"
+  },
+  {
+   "path": "rd-expense-diagnosis/references/high-tech-input.schema.json",
+   "size": 2655,
+   "sha256": "1393c8e072bab168fdc9b55b7c5f21439552d2721b002c2b8b9e231a23534a41"
+  },
+  {
+   "path": "rd-expense-diagnosis/references/industry-checklists.md",
+   "size": 5574,
+   "sha256": "2ef754d83f2a949b968650db8fcde99f6daed68acdfe293770ea90197d1ff576"
+  },
+  {
+   "path": "rd-expense-diagnosis/references/input-output-contracts.md",
+   "size": 7584,
+   "sha256": "9853ae4884226d4dab9f20e10b0cf39a614d3922f53020f2d17288ae642b906d"
+  },
+  {
+   "path": "rd-expense-diagnosis/references/jiadi-kouchu.md",
+   "size": 11694,
+   "sha256": "527cf9c45935687622d5144ccd9cba0b9e9be0d5da233915eb51a24f3757989d"
+  },
+  {
+   "path": "rd-expense-diagnosis/references/regulatory-version.md",
+   "size": 6966,
+   "sha256": "b45af19c7238346883f159b9e53c88257ddc354af72682cdff7f0c495914b1ac"
+  },
+  {
+   "path": "rd-expense-diagnosis/references/reporting-style.md",
+   "size": 3862,
+   "sha256": "b5e7dea85678ea4f0f62c65b38bcb47c265c67f98cecdd76653b535577836edb"
+  },
+  {
+   "path": "rd-expense-diagnosis/references/tianchuan-expression.md",
+   "size": 5668,
+   "sha256": "02ddbe8881964f43e2f78ce707779cee3cc8ade03f2739a8dfe5d869f1513779"
+  },
+  {
+   "path": "rd-expense-diagnosis/scripts/analyze_high_tech_eligibility.py",
+   "size": 17846,
+   "sha256": "dac2c4b60858fc50000f1846638b770b5d08848c5ad7f4fc5fc3760bedb0fdf8"
+  },
+  {
+   "path": "rd-expense-diagnosis/scripts/analyze_timesheet.py",
+   "size": 13288,
+   "sha256": "b3aad236da44b6315caeef72cdd57c6c686758e2e8140196d93c78e21faa2b7e"
+  },
+  {
+   "path": "rd-expense-diagnosis/scripts/check_rd_staff.py",
+   "size": 21248,
+   "sha256": "aff1eecbc6b0b7c31889538766230c5e75e64ac4f57bccdb26387e131135d6e3"
+  },
+  {
+   "path": "rd-expense-diagnosis/scripts/diagnose_rd_package.py",
+   "size": 36188,
+   "sha256": "0bc8938be40f1fc6256f0c23090ab889aa51083d6173e37a58b2b95dbd52fe9f"
+  },
+  {
+   "path": "rd-expense-diagnosis/scripts/doctor.py",
+   "size": 6260,
+   "sha256": "7064b99cbf6120ff410d4303877a871b2b9d364b2952cdb72fd9b33aeef0124f"
+  },
+  {
+   "path": "rd-expense-diagnosis/scripts/extract_rd_summary.py",
+   "size": 33343,
+   "sha256": "d364199be8adc04591ada8f1d498708abc858a676f8078e958bc968f4efca757"
+  },
+  {
+   "path": "rd-expense-diagnosis/scripts/generate_demo_workbooks.py",
+   "size": 3073,
+   "sha256": "2409c11c7ab1ec2249bc2a55eda1e3837b12b733c23dc648f5b034588eee7ee6"
+  },
+  {
+   "path": "rd-expense-diagnosis/scripts/generate_formal_report.py",
+   "size": 38630,
+   "sha256": "c67ec6a74a95502fa03a86a3619fa22c59d892c81a81967889f08aeb8a333143"
+  },
+  {
+   "path": "rd-expense-diagnosis/scripts/privacy_audit.py",
+   "size": 9034,
+   "sha256": "1f3d52e7fd2a8cab8d75afa4bbab73d41c7188a1ed94ff7319f5eff192ff8b61"
+  },
+  {
+   "path": "rd-expense-diagnosis/scripts/run_demo.py",
+   "size": 1518,
+   "sha256": "4902c017f019dcaa6b314153e8717f417245fb96cd91c9b81550a6d803ff0ce2"
+  },
+  {
+   "path": "rd-expense-diagnosis/tests/test_scripts.py",
+   "size": 25396,
+   "sha256": "ddca6fdefd699ee72be71536e0402b00002b60e910487d704f050b6d0b881b2a"
+  },
+  {
+   "path": "rd-expense-diagnosis/tests/test_v66_formal_report.py",
+   "size": 2653,
+   "sha256": "637de68cda0678b2467f434ae2170598c4ff4ce1d015c8cda2c0403f32ff463d"
+  },
+  {
+   "path": "rd-expense-diagnosis/tests/test_v66_matrix_consistency.py",
+   "size": 4801,
+   "sha256": "93095c3612226411f8d883e24c938028c254337da0209075ead81f8f66c57ff1"
+  },
+  {
+   "path": "rd-expense-diagnosis/tests/test_v66_other_version.py",
+   "size": 4608,
+   "sha256": "e662bf46167ac46c4adea7b50034170591c60a327f38ce15c0f54f108575e13b"
+  },
+  {
+   "path": "rd-expense-diagnosis/tests/test_v66_staff_crosscheck.py",
+   "size": 6718,
+   "sha256": "39ea3bdc34d20b612ddab6b025d067b4ff50ce60ae27163577445e434b0acf06"
+  },
+  {
+   "path": "rd-expense-diagnosis/tests/test_v71_public_release.py",
+   "size": 3923,
+   "sha256": "d2edaf8b9044ecb1ebf4e08de95dc1e718037dd029cd7d6fc790541648af85dd"
+  },
+  {
+   "path": "reconciliation/SKILL.md",
+   "size": 12947,
+   "sha256": "fc0c12ed1122569aa75b35c6b1e88d2d04e1398235060a7c6710311079f4f718"
+  },
+  {
+   "path": "reconciliation/SKILL_v2.md",
+   "size": 29623,
+   "sha256": "08e898db844ed8cc241134830c3b35825630be481d13e284b53d6e68e6714bc4"
+  },
+  {
+   "path": "reconciliation/scripts/reconcile_extract.py",
+   "size": 15646,
+   "sha256": "abf52b7baa09b417abe85c1f9ca3eb462b371aba50d9884b0e91d46b24e672fb"
+  },
+  {
+   "path": "regulatory-penalty-evaluator/SKILL.md",
+   "size": 22898,
+   "sha256": "fa2abb2b2b4655640367b4d9ebea056fb087cd0086884a6fbb89cdb66c1fe643"
+  },
+  {
+   "path": "regulatory-penalty-evaluator/references/audit_firm_penalty_patterns.md",
+   "size": 7928,
+   "sha256": "1b8d2f748c9d76afd386f112fbc09fe96e3d8cba2278eec4b7e4905abe4e9f43"
+  },
+  {
+   "path": "regulatory-penalty-evaluator/references/law_quick_reference.md",
+   "size": 7987,
+   "sha256": "a4c10e81cb07143fc479e53358e18c9d360993d80975f0373746f0272e322d26"
+  },
+  {
+   "path": "regulatory-penalty-evaluator/references/penalty_index.md",
+   "size": 15071,
+   "sha256": "3680ab21b4580f18c119c416b464253b3fa52b8fe455a31f05f2c8ddbbe6ee8c"
+  },
+  {
+   "path": "voucher-pdf-split/SKILL.md",
+   "size": 3578,
+   "sha256": "e06e71cfa491aaa2b4b748f74fbf0f01abd6b089675d7ed96a8f4e34febc5149"
+  },
+  {
+   "path": "voucher-pdf-split/scripts/split_voucher.py",
+   "size": 6367,
+   "sha256": "7c7c32df16d8eb872aee71be36c887a68e5a4d36791d2e5c2d8fbe7b6c39cb4b"
+  },
+  {
+   "path": "xlsx/LICENSE.txt",
+   "size": 11357,
+   "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+  },
+  {
+   "path": "xlsx/SKILL.md",
+   "size": 9770,
+   "sha256": "f32b1c2b5d5d31e02964df110d6489613d9345f86830c118cfe24159d8448ce6"
+  },
+  {
+   "path": "xlsx/scripts/recalc.py",
+   "size": 34340,
+   "sha256": "7265aa4a41f5273596ee5694ce8a4d881c18adafb6203fece769107d08403263"
+  },
+  {
+   "path": "xlsx/scripts/office/soffice.py",
+   "size": 9100,
+   "sha256": "bcfa227707681ffbecc0f0af5c4e7155407b3baaf5cec5cdd41387c97cdd40c7"
+  },
+  {
+   "path": "xlsx/scripts/office/validate.py",
+   "size": 7808,
+   "sha256": "8c10ec61d8e880877515019e1fe8fab9a1f590c9e50ed0631418e960aca1e313"
+  },
+  {
+   "path": "xlsx/scripts/office/helpers/pptx_chart.py",
+   "size": 9938,
+   "sha256": "aed734e9a6c743ae712fc228c868bf0f6abcfb6a53549eefb19081b15d240fda"
+  },
+  {
+   "path": "xlsx/scripts/office/helpers/pptx_slide.py",
+   "size": 3352,
+   "sha256": "06fe06953bf038826b85ecc142f4dc9299a37fa0c4e4dd9b00b10486df33524d"
+  },
+  {
+   "path": "xlsx/scripts/office/helpers/pptx_theme.py",
+   "size": 3510,
+   "sha256": "ebb54c56e9c13807f5f98f0cae22d47cdd0162da8525eaa664e3f2c8c8d6bb03"
+  },
+  {
+   "path": "xlsx/scripts/office/helpers/__init__.py",
+   "size": 4042,
+   "sha256": "5c456ffc522900399b5f9402f92d66aaf2d9f87655d236c69f60bf07f4fd7c9b"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+   "size": 1963,
+   "sha256": "9e0b7209fc69ab11987900404540969976000c5ebe4d4f58c43dc3842886bf3a"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+   "size": 2515,
+   "sha256": "451958454e8588dfc7cd945981ada142ca06ff3307937f5700df059c2b307fa8"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+   "size": 2856,
+   "sha256": "6de111e11403f7cd49027400755bae0ea1cabef2815f09bd40a24f0017613b24"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+   "size": 1344,
+   "sha256": "f565adfef5a502044abc3a9153e157edc25af78304d335994afb958874b15e26"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+   "size": 74984,
+   "sha256": "41b93bd8857cc68b1e43be2806a872d736a9bdd6566900062d8fdb57d7bbb354"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+   "size": 6956,
+   "sha256": "3fd0586f2637b98bb9886f0e0b67d89e1cc987c2d158cc7deb5f5b9890ced412"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+   "size": 51302,
+   "sha256": "29b254ee0d10414a8504b5a08149c7baec35a60d5ff607d6b3f492aa36815f40"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+   "size": 624,
+   "sha256": "5cb76dabd8b97d1e9308a1700b90c20139be4d50792d21a7f09789f5cccd6026"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+   "size": 152039,
+   "sha256": "5375417f0f5394b8dd1a7035b9679151f19a6b65df309dec10cfb4a420cb00e9"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+   "size": 1231,
+   "sha256": "5d389d42befbebd91945d620242347caecd3367f9a3a7cf8d97949507ae1f53c"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+   "size": 8862,
+   "sha256": "b4532b6d258832953fbb3ee4c711f4fe25d3faf46a10644b2505f17010d01e88"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+   "size": 14795,
+   "sha256": "bdad416b096b61d37b71603b2c949484f9070c830bdaeba93bf35e15c8900614"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+   "size": 83612,
+   "sha256": "d173c3e5d61e42e2e3a97226c632fd2ab7cc481fc4e492365b87024ab546daff"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+   "size": 1269,
+   "sha256": "3c6709101c6aaa82888df5d8795c33f9e857196790eb320d9194e64be2b6bdd8"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+   "size": 7328,
+   "sha256": "0b364451dc36a48dd6dae0f3b6ada05fd9b71e5208211f8ee5537d7e51a587e2"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+   "size": 6382,
+   "sha256": "e2abacbb9a55ce1365f8961bc1b1395bbc811e512b111000d8c333f98458dece"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+   "size": 1248,
+   "sha256": "0ef4bb354ff44b923564c4ddbdda5987919d220225129ec94614a618ceafc281"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+   "size": 880,
+   "sha256": "0d103b99a4a8652f8871552a69d42d2a3760ac6a5e3ef02d979c4273257ff6a4"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+   "size": 2608,
+   "sha256": "9c085407751b9061c1f996f6c39ce58451be22a8d334f09175f0e89e42736285"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+   "size": 3507,
+   "sha256": "bc92e36ccd233722d4c5869bec71ddc7b12e2df56059942cce5a39065cc9c368"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+   "size": 7507,
+   "sha256": "7b5b7413e2c895b1e148e82e292a117d53c7ec65b0696c992edca57b61b4a74b"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+   "size": 23313,
+   "sha256": "3213ef1631606250f5010b42cad7ef716f7c59426367798e33c374c0ec391d3a"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+   "size": 1367,
+   "sha256": "12264f3c03d738311cd9237d212f1c07479e70f0cbe1ae725d29b36539aef637"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+   "size": 242277,
+   "sha256": "beffeed56945c22a77440122c8bdc426f3fcbe7f3b12ea0976c770d1f8d54578"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+   "size": 26148,
+   "sha256": "f5ee623b08b6a66935e5aced2f5d8ad0fc71bf9e8e833cd490150c0fa94b8763"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+   "size": 25279,
+   "sha256": "585bedc1313b40888dcc544cb74cd939a105ee674f3b1d3aa1cc6d34f70ff155"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+   "size": 535,
+   "sha256": "133c9f64a5c5d573b78d0a474122b22506d8eadb5e063f67cdbbb8fa2f161d0e"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+   "size": 5712,
+   "sha256": "6bdeb169c3717eb01108853bd9fc5a3750fb1fa5b82abbdd854d49855a40f519"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+   "size": 4010,
+   "sha256": "475dcae1e7d1ea46232db6f8481040c15e53a52a3c256831d3df204212b0e831"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+   "size": 171367,
+   "sha256": "c2dd9f61f892deae6acd8d20771ea79b12018af25f3bf8d06639c8542d218cfd"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+   "size": 4646,
+   "sha256": "a539aa2fb154fa50e0f5cc97e6ad7cbc66f8ec3e3746f61ec6a8b0d5d15ecdf2"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/mce/mc.xsd",
+   "size": 3127,
+   "sha256": "3a37e461ecf5a8670fdec34029703401f8728ab9c96ec1739a6ae58d55212413"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/microsoft/wml-2010.xsd",
+   "size": 26549,
+   "sha256": "568b26ee156cb9549aa439ca2158965f77b7c1602b7e0316f40ac6cf586e35f2"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/microsoft/wml-2012.xsd",
+   "size": 3745,
+   "sha256": "0fa75578a000439a7988ba0c59fdc69f774bbd416cbacc14d07125b3f686cb74"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/microsoft/wml-2018.xsd",
+   "size": 901,
+   "sha256": "be0ff793a22dd31384650c3a4da14c2fa8062751c2e97b0e5ee852bda13c60ad"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+   "size": 1778,
+   "sha256": "fddc2b880cabb9005aebbc7e783e53c19fec1c03df7d0e2f2076a33a0fdfd081"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+   "size": 1002,
+   "sha256": "127ca209fa73d7cb708449cb355c871867948a96e4a74f7bf5811ef62d17991d"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+   "size": 600,
+   "sha256": "842e7163409c8d74f4d7088a8bc99500d80bc75332681a0980055b08f374a604"
+  },
+  {
+   "path": "xlsx/scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+   "size": 745,
+   "sha256": "16f6f8072249f431370723c2cd8974672e0d9c897e00e97dd918079df934871b"
+  },
+  {
+   "path": "xlsx/scripts/office/validators/base.py",
+   "size": 34369,
+   "sha256": "6129ec6a4fc0a4aa78af1434f9baa73994cc24d3261afda4e680e00f215cbf3b"
+  },
+  {
+   "path": "xlsx/scripts/office/validators/docx.py",
+   "size": 19745,
+   "sha256": "7b0f1a23c9cd9ff07187d9d7d359f62317f94a5e389d63fd19766e1688a195a2"
+  },
+  {
+   "path": "xlsx/scripts/office/validators/pptx.py",
+   "size": 21058,
+   "sha256": "3a100ec5f00ae183bca67f4aaa8e3e902caee60254e141b8120f32c53d85cee7"
+  },
+  {
+   "path": "xlsx/scripts/office/validators/redlining.py",
+   "size": 18983,
+   "sha256": "f9c4455adc32b3890d5203d6c25d868d98d7e970bbad76b686f502950737599a"
+  },
+  {
+   "path": "xlsx/scripts/office/validators/__init__.py",
+   "size": 336,
+   "sha256": "83e0f035c5abea238d3f2c3968afbd511ed022b527b7c9cb60a9434cc34ff987"
+  }
+ ]
+}

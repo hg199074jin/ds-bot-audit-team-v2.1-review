@@ -1,0 +1,220 @@
+{
+ "notice": {
+  "sha256": "98366baaa1f18c5ebe937a2f8942210d044ee7220f4fbb075e34e9494d5b5325",
+  "chars": 934,
+  "original_chars": 159
+ },
+ "bots": {
+  "A01": {
+   "bot_id": "session-97788b1e-9051-47e2-a5ce-26f96a38d84b",
+   "orig_chars": 815,
+   "orig_sha256": "d7694647466781180c66ebc1ada7c0abcfacdc056e174d8a0870578616ceb8a5",
+   "new_chars": 2613,
+   "new_sha256": "b013c379ef03a3872e55c3782a34661ffa4dc321c66f6888735a38968252c7d7",
+   "always": [
+    "audit-core",
+    "audit-evidence",
+    "audit-knowledge",
+    "audit-workspace",
+    "audit-planning"
+   ],
+   "catalog": [
+    "audit-arena",
+    "audit-economic-responsibility",
+    "audit-financial-analysis-tool",
+    "audit-project-capital",
+    "audit-soe-internal",
+    "financial-dd-checklist",
+    "pdf"
+   ]
+  },
+  "A02": {
+   "bot_id": "session-f97c73f7-7b7f-48ad-9c33-0ad54308f9b8",
+   "orig_chars": 569,
+   "orig_sha256": "b548747371ca2a11dc2199cd69a8059b1c44c6fe8e9730bfa6914ed77fadc959",
+   "new_chars": 1042,
+   "new_sha256": "cefd9733e3d78ea8786a678de1c4fb8f310dd949f71defc83c5f8243204e3d49",
+   "always": [
+    "audit-core",
+    "audit-evidence",
+    "audit-knowledge",
+    "audit-workspace",
+    "audit-data-analysis"
+   ],
+   "catalog": [
+    "accounting-entry-test",
+    "audit-project-capital",
+    "audit-report-review",
+    "chen-yiwei-perspective",
+    "construction-inprogress-anomaly",
+    "excel-match-audit",
+    "expense-reimbursement-review",
+    "gross-margin-attribution",
+    "officecli-xlsx",
+    "pdf",
+    "reconciliation",
+    "voucher-pdf-split",
+    "xlsx"
+   ]
+  },
+  "A03": {
+   "bot_id": "session-acc49ec7-e754-40ec-8556-5a9684fcbdf0",
+   "orig_chars": 553,
+   "orig_sha256": "0ef2f5820dd2b0fb58dfc7b4209e5905785c15eca2b894bb0f11a0fb7b5f2e06",
+   "new_chars": 1026,
+   "new_sha256": "f1805a2644b549632aad576aa9c98e8cd2db03b239a5154fb568ca6dbe2854af",
+   "always": [
+    "audit-core",
+    "audit-evidence",
+    "audit-knowledge",
+    "audit-workspace",
+    "audit-fund-tracing"
+   ],
+   "catalog": [
+    "audit-project-capital",
+    "bankflow-match-local",
+    "excel-match-audit",
+    "officecli-xlsx",
+    "pdf",
+    "xlsx"
+   ]
+  },
+  "A04": {
+   "bot_id": "session-4b3983dc-7760-42ae-b94f-026ee6d5c706",
+   "orig_chars": 550,
+   "orig_sha256": "730e295e8366584d311e96877f37de2cd15346a64190ba15575df6c30bb7deb6",
+   "new_chars": 1023,
+   "new_sha256": "dd4ee3b0e3b7af05fb7790928663de71380278aef39b77a62c33d0c36b7f5ed1",
+   "always": [
+    "audit-core",
+    "audit-evidence",
+    "audit-knowledge",
+    "audit-workspace",
+    "audit-compliance"
+   ],
+   "catalog": [
+    "audit-problem-classifier",
+    "audit-soe-internal",
+    "docx",
+    "pdf",
+    "xlsx"
+   ]
+  },
+  "A05": {
+   "bot_id": "session-71b848b7-9103-4506-a5f2-49efe60ef899",
+   "orig_chars": 533,
+   "orig_sha256": "5d344acbdfc27e787882759db4bdc980c5d8fb3829e6b3837d2d869d5c7f8a93",
+   "new_chars": 1006,
+   "new_sha256": "ec810bf53350f86d9256e4bdcf1f5ebc4ed9b514f04cbfe0816e7374bbe448aa",
+   "always": [
+    "audit-core",
+    "audit-evidence",
+    "audit-knowledge",
+    "audit-workspace",
+    "audit-investigation"
+   ],
+   "catalog": [
+    "accounting-entry-test",
+    "asset-valuation-reviewer",
+    "audit-economic-responsibility",
+    "chen-yiwei-perspective",
+    "docx",
+    "pdf",
+    "reconciliation",
+    "regulatory-penalty-evaluator",
+    "xlsx"
+   ]
+  },
+  "A06": {
+   "bot_id": "session-4b8b41c4-444c-4922-91db-571c732c49d1",
+   "orig_chars": 576,
+   "orig_sha256": "63ed13fc842b40687e3724d96c35bac1b34042e64462c0e0fdc6d62c02bd5411",
+   "new_chars": 1049,
+   "new_sha256": "26055083b87a71e609d1baeabf5451922531dbf9e198ba4aa9bd85d5efe0b1ea",
+   "always": [
+    "audit-core",
+    "audit-evidence",
+    "audit-knowledge",
+    "audit-workspace",
+    "audit-reporting"
+   ],
+   "catalog": [
+    "audit-problem-classifier",
+    "docx",
+    "management-suggestion-letter",
+    "officecli-docx",
+    "officecli-xlsx",
+    "pdf",
+    "xlsx"
+   ]
+  },
+  "A08": {
+   "bot_id": "session-fa129978-382a-4412-8e88-3515e7b132c1",
+   "orig_chars": 678,
+   "orig_sha256": "1812b3bd65efc51a14eccb5a0d21fc3ec94eff3e9d8519bb59527e9f7a60dc04",
+   "new_chars": 1151,
+   "new_sha256": "4f758d58cc764c836855fc383a7afe3bb200461260f305e3cacfc564f2da73b8",
+   "always": [
+    "audit-core",
+    "audit-evidence",
+    "audit-knowledge",
+    "audit-workspace",
+    "audit-data-verify"
+   ],
+   "catalog": [
+    "asset-valuation-reviewer",
+    "audit-cycle-inventory-cost",
+    "audit-cycle-invest-finance",
+    "audit-cycle-payroll-expense",
+    "audit-cycle-procurement",
+    "audit-cycle-sales",
+    "audit-financial-analysis-tool",
+    "chen-yiwei-perspective",
+    "confirmation-address-auditor",
+    "construction-inprogress-anomaly",
+    "cost-calculation",
+    "excel-match-audit",
+    "expense-reimbursement-review",
+    "gross-margin-attribution",
+    "inventory-valuation-wavg",
+    "officecli-xlsx",
+    "pdf",
+    "rd-expense-diagnosis",
+    "voucher-pdf-split",
+    "xlsx"
+   ]
+  },
+  "A09": {
+   "bot_id": "session-6ea75e8e-f6b6-4ffd-b6e1-75537a2068d1",
+   "orig_chars": 632,
+   "orig_sha256": "72301d98c4ca3222b84b256bb52c88d68bcae06413ee2ffd7bd81edcb5823fea",
+   "new_chars": 1105,
+   "new_sha256": "a1e8c2134fe34a3c6b4dcbfd8f0863e17623419d0a4c56d701386dabfa331a44",
+   "always": [
+    "audit-core",
+    "audit-evidence",
+    "audit-knowledge",
+    "audit-workspace",
+    "audit-annual-consolidation-notes",
+    "casting-requirements-skill"
+   ],
+   "catalog": [
+    "asset-valuation-reviewer",
+    "audit-data-verify",
+    "audit-report-review",
+    "chen-yiwei-perspective",
+    "docx",
+    "officecli-docx",
+    "officecli-xlsx",
+    "pdf",
+    "xlsx"
+   ]
+  }
+ },
+ "modes": {},
+ "totals": {
+  "always": 41,
+  "catalog": 76,
+  "attached": 117
+ }
+}
